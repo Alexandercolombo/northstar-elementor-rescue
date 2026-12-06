@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1600, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <title>Northstar Dental Studio | Slide 2 JSON &amp; PHP 8.1+ MU-Plugin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ground: #F4F6F3;
+      --surface: #FBFDFB;
+      --surface-tint: #EAEFE9;
+      --ink: #14362B;
+      --ink-secondary: #435B52;
+      --accent: #1E6B5C;
+      --border: #D5DDD6;
+      --border-strong: #B8C4BA;
+      --warn-ink: #8C3B2B;
+      --warn-bg: #F7ECE9;
+      --warn-border: #DFC3BC;
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+
+    [hidden] { display: none !important; }
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 1600px;
+      height: 1200px;
+      overflow: hidden;
+      background-color: var(--ground);
+      color: var(--ink);
+      font-family: var(--font-body);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    code, pre, .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-variant-ligatures: none;
+    }
+
+    .slide {
+      width: 1600px;
+      height: 1200px;
+      padding: 72px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+    }
+
+    .slide-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 32px;
+      flex-shrink: 0;
+    }
+
+    .slide-header h1 {
+      margin: 0 0 6px;
+      font-family: var(--font-display);
+      font-size: 42px;
+      font-weight: 500;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+    }
+
+    .slide-subtitle {
+      margin: 0;
+      font-size: 17px;
+      color: var(--ink-secondary);
+      line-height: 1.4;
+    }
+
+    .slide-badge {
+      padding: 8px 14px;
+      border: 1px solid var(--border-strong);
+      border-radius: 5px;
+      background-color: var(--surface);
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+      white-space: nowrap;
+      font-variant-ligatures: none;
+    }
+
+    .code-grid {
+      display: grid;
+      grid-template-columns: 0.96fr 1.14fr;
+      gap: 28px;
+      flex: 1 1 auto;
+      min-height: 0;
+    }
+
+    .code-column {
+      display: flex;
+      flex-direction: column;
+      background-color: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      overflow: hidden;
+      min-height: 0;
+    }
+
+    .pane-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 11px 18px;
+      border-bottom: 1px solid var(--border);
+      background-color: var(--surface-tint);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink);
+      flex-shrink: 0;
+      font-variant-ligatures: none;
+    }
+
+    .pane-head-warn {
+      background-color: var(--warn-bg);
+      border-bottom: 1px solid var(--warn-border);
+      color: var(--warn-ink);
+    }
+
+    .pane-head-split {
+      border-top: 1px solid var(--border-strong);
+    }
+
+    .tag-pill {
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      white-space: nowrap;
+      font-variant-ligatures: none;
+    }
+
+    .tag-warn {
+      background-color: var(--surface);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-ink);
+    }
+
+    .tag-ok {
+      background-color: var(--accent);
+      border: 1px solid var(--accent);
+      color: var(--surface);
+    }
+
+    .code-block {
+      margin: 0;
+      padding: 12px 18px;
+      font-family: var(--font-mono);
+      font-size: 11.7px;
+      line-height: 1.38;
+      color: var(--ink);
+      background-color: var(--surface);
+      white-space: pre;
+      overflow: hidden;
+      flex: 1 1 auto;
+      font-variant-ligatures: none;
+    }
+
+    .hl-bad {
+      color: var(--warn-ink);
+      font-weight: 500;
+    }
+
+    .hl-good {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .hl-muted {
+      color: var(--ink-secondary);
+    }
+
+    .summary-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      background-color: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .sum-cell {
+      padding: 16px 22px;
+      border-right: 1px solid var(--border);
+    }
+
+    .sum-cell:last-child {
+      border-right: 0;
+    }
+
+    .sum-title {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--ink);
+      margin-bottom: 5px;
+    }
+
+    .sum-text {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.42;
+      color: var(--ink-secondary);
+    }
+
+    .slide-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-secondary);
+      flex-shrink: 0;
+      font-variant-ligatures: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <header class="slide-header">
+      <div>
+        <h1>Inside the Refactor: JSON Schema &amp; PHP 8.1+ Hygiene</h1>
+        <p class="slide-subtitle">Converting nested Elementor sections into native Flexbox containers and scoping addon cleanup strictly to rescued pages.</p>
+      </div>
+      <span class="slide-badge">REFERENCE SPECIMEN / 02</span>
+    </header>
+
+    <div class="code-grid">
+      <!-- LEFT: BEFORE / AFTER ELEMENTOR JSON -->
+      <section class="code-column">
+        <div class="pane-head pane-head-warn">
+          <span>elementor-kit/before-legacy-sections.json</span>
+          <span class="tag-pill tag-warn">55 NODES / -42px MARGIN</span>
+        </div>
+        <pre class="code-block">{
+  "id": "leg_sec_hero",
+  <span class="hl-bad">"elType": "section"</span>,
+  "settings": {
+    <span class="hl-bad">"padding_mobile": { "top": "140", "bottom": "110" }</span>,
+    <span class="hl-bad">"margin_mobile": { "right": "-42", "left": "-42" }</span>
+  },
+  "elements": [{
+    "elType": "column",
+    "elements": [{
+      <span class="hl-bad">"elType": "section", "isInner": true</span>,
+      "elements": [{
+        "elType": "column",
+        "elements": [
+          { <span class="hl-bad">"widgetType": "eael-dual-color-header"</span>, "title_tag": "h1" },
+          { "widgetType": "button", <span class="hl-bad">"_element_custom_width": { "size": 458 }</span> },
+          { "widgetType": "image", <span class="hl-bad">"image_size": "custom"</span> }
+        ]
+      }]
+    }]
+  }]
+}</pre>
+
+        <div class="pane-head pane-head-split">
+          <span>elementor-kit/after-flexbox-containers.json</span>
+          <span class="tag-pill tag-ok">23 NODES / FLEXBOX</span>
+        </div>
+        <pre class="code-block">{
+  "id": "ns_ctr_hero",
+  <span class="hl-good">"elType": "container"</span>,
+  "settings": {
+    <span class="hl-good">"container_type": "flex", "content_width": "boxed"</span>,
+    "flex_direction": "row", <span class="hl-good">"flex_direction_mobile": "column"</span>,
+    "padding_mobile": { "top": "40", "right": "20", "left": "20" },
+    <span class="hl-good">"margin": { "top": "0", "right": "0", "left": "0" }</span>
+  },
+  "elements": [{
+    "id": "ns_ctr_hero_media", "elType": "container",
+    <span class="hl-good">"isInner": true</span>,
+    "elements": [{
+      "id": "ns_w_hero_img", "widgetType": "image",
+      "settings": { "image": { "id": 412 }, <span class="hl-good">"image_size": "full"</span> }
+    }]
+  }]
+}</pre>
+      </section>
+
+      <!-- RIGHT: PHP 8.1+ MU-PLUGIN -->
+      <section class="code-column">
+        <div class="pane-head">
+          <span>elementor-kit/mu-plugin/northstar-elementor-hygiene.php</span>
+          <span class="tag-pill tag-ok">PHP 8.1+ / RESCUED-PAGE GATE</span>
+        </div>
+        <pre class="code-block"><span class="hl-muted">&lt;?php</span>
+<span class="hl-good">declare(strict_types=1);</span>
+namespace Northstar\ElementorHygiene;
+if ( ! defined( 'ABSPATH' ) ) { exit; }
+
+final class HygieneController {
+    private const LEGACY_ADDON_STYLES = [
+        'eael-general', 'eael-dual-color-header',
+        'uael-frontend', 'jet-elements', 'happy-elementor-addons',
+    ];
+
+    public static function boot(): void {
+        <span class="hl-good">add_action( 'wp_enqueue_scripts', [ self::class, 'dequeue_unused_assets' ], 100 );</span>
+        <span class="hl-good">add_action( 'wp_head', [ self::class, 'print_hero_lcp_preload' ], 2 );</span>
+        <span class="hl-good">add_action( 'wp', [ self::class, 'strip_wp_head_overhead' ] );</span>
+        <span class="hl-good">add_filter( 'wp_get_attachment_image_attributes',</span>
+            <span class="hl-good">[ self::class, 'filter_hero_image_attributes' ], 20, 3 );</span>
+        add_filter( 'elementor/frontend/print_google_fonts',
+            [ self::class, 'maybe_disable_elementor_google_fonts' ] );
+    }
+
+    public static function <span class="hl-good">is_rescued_page()</span>: bool {
+        if ( is_admin() || self::is_elementor_editor_or_preview() || ! is_singular() ) { return false; }
+        $id = get_queried_object_id();
+        return '1' === (string) get_post_meta( $id, '_northstar_flexbox_rescued', true );
+    }
+
+    public static function dequeue_unused_assets(): void {
+        if ( ! self::is_rescued_page() ) { return; }
+        $id = get_queried_object_id();
+        if ( self::template_requires_form( $id ) || self::template_requires_slider( $id ) ) { return; }
+        foreach ( self::LEGACY_ADDON_STYLES as $handle ) {
+            wp_dequeue_style( $handle ); wp_deregister_style( $handle );
+        }
+    }
+
+    public static function print_hero_lcp_preload(): void {
+        if ( ! self::is_rescued_page() ) { return; }
+        printf( '&lt;link rel="preload" as="image" href="%s" <span class="hl-good">fetchpriority="high"</span>&gt;' . "\n",
+            <span class="hl-good">esc_url( $hero_url )</span> );
+    }
+}</pre>
+      </section>
+    </div>
+
+    <section class="summary-strip">
+      <div class="sum-cell">
+        <span class="sum-title">Explicit Rescued-Page Opt-In</span>
+        <p class="sum-text">Runs strictly when _northstar_flexbox_rescued is enabled, skipping wp-admin, Elementor editor/preview, and form or slider pages.</p>
+      </div>
+      <div class="sum-cell">
+        <span class="sum-title">Accurate Hero LCP &amp; Core Safety</span>
+        <p class="sum-text">Filters hero &lt;img&gt; attributes via wp_get_attachment_image_attributes and never deregisters shared core swiper or block handles.</p>
+      </div>
+      <div class="sum-cell">
+        <span class="sum-title">Real Elementor Container Schema</span>
+        <p class="sum-text">Uses isInner: true on nested containers, registered full image sizing, and nested-accordion child containers in elements[].</p>
+      </div>
+    </section>
+
+    <footer class="slide-footer">
+      <span>Verified programmatically via tests/verify.mjs (schema conformance, PHP opt-in guards, zero negative margins)</span>
+      <span>Northstar Dental Studio Reference Specimen</span>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,1745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <title>Northstar Dental Studio | Elementor Pro Rescue &amp; CWV Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ground: #F4F6F3;
+      --surface: #FBFDFB;
+      --surface-tint: #EAEFE9;
+      --ink: #14362B;
+      --ink-secondary: #435B52;
+      --accent: #1E6B5C;
+      --accent-hover: #165246;
+      --border: #D5DDD6;
+      --border-strong: #B8C4BA;
+      --warn-ink: #8C3B2B;
+      --warn-bg: #F7ECE9;
+      --warn-border: #DFC3BC;
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      --max-w: 1200px;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      max-width: 100%;
+      overflow-x: clip;
+      background-color: var(--ground);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::selection {
+      background-color: var(--accent);
+      color: var(--surface);
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    code, pre, .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-variant-ligatures: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin-inline: auto;
+      padding-inline: 32px;
+    }
+
+    /* Specimen Inspector Mode Bar */
+    .mode-bar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mode-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-block: 12px;
+      flex-wrap: wrap;
+    }
+
+    .specimen-identity {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--ink-secondary);
+    }
+
+    .specimen-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      background-color: var(--ground);
+      color: var(--ink);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      white-space: nowrap;
+      font-variant-ligatures: none;
+    }
+
+    .mode-tabs {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .mode-tab {
+      appearance: none;
+      border: 1px solid var(--border);
+      background-color: var(--ground);
+      color: var(--ink-secondary);
+      padding: 7px 14px;
+      border-radius: 5px;
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.25;
+      transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+    }
+
+    .mode-tab:hover {
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+
+    .mode-tab[aria-selected="true"] {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: var(--surface);
+    }
+
+    /* ================= AFTER: CLEAN ELEMENTOR FLEXBOX ================= */
+    .studio-header {
+      border-bottom: 1px solid var(--border);
+      background-color: var(--ground);
+    }
+
+    .studio-header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding-block: 20px;
+      flex-wrap: wrap;
+    }
+
+    .studio-wordmark {
+      font-family: var(--font-display);
+      font-size: 21px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    .studio-nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .studio-nav a {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      text-decoration: none;
+    }
+
+    .studio-nav a:hover {
+      color: var(--ink);
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 22px;
+      border: 1px solid var(--accent);
+      border-radius: 5px;
+      background-color: var(--accent);
+      color: var(--surface);
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      line-height: 1.2;
+      transition: background-color 140ms ease, border-color 140ms ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 22px;
+      border: 1px solid var(--border-strong);
+      border-radius: 5px;
+      background-color: var(--surface);
+      color: var(--ink);
+      font-size: 15px;
+      font-weight: 500;
+      text-decoration: none;
+      line-height: 1.2;
+      transition: border-color 140ms ease, background-color 140ms ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--ink);
+      background-color: var(--surface-tint);
+    }
+
+    .hero-section {
+      padding-block: 68px 56px;
+    }
+
+    .hero-flex {
+      display: flex;
+      align-items: center;
+      gap: 48px;
+    }
+
+    .hero-copy {
+      flex: 1 1 44%;
+      min-width: 0;
+    }
+
+    .hero-copy h1 {
+      margin: 0 0 20px;
+      font-family: var(--font-display);
+      font-size: clamp(32px, 4vw, 48px);
+      font-weight: 500;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+
+    .hero-lead {
+      margin: 0 0 28px;
+      font-size: 17px;
+      line-height: 1.65;
+      color: var(--ink-secondary);
+      max-width: 48ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .hero-media {
+      flex: 1 1 56%;
+      min-width: 0;
+    }
+
+    .hero-photo {
+      width: 100%;
+      aspect-ratio: 1376 / 768;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
+    /* Studio Facts Band */
+    .facts-band {
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      background-color: var(--surface);
+    }
+
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .fact-cell {
+      padding: 22px 24px 22px 0;
+    }
+
+    .fact-cell + .fact-cell {
+      padding-left: 24px;
+      border-left: 1px solid var(--border);
+    }
+
+    .fact-label {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-secondary);
+      margin-bottom: 6px;
+    }
+
+    .fact-value {
+      display: block;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    /* Content Sections */
+    .editorial-section {
+      padding-block: 68px;
+    }
+
+    .editorial-section + .editorial-section {
+      border-top: 1px solid var(--border);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 36px;
+      flex-wrap: wrap;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(26px, 3vw, 36px);
+      font-weight: 500;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      max-width: 24ch;
+    }
+
+    .section-note {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink-secondary);
+      max-width: 42ch;
+    }
+
+    /* Treatments Flat Grid */
+    .treatment-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-top: 1px solid var(--border);
+    }
+
+    .treatment-row {
+      padding: 28px 32px 28px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .treatment-row:nth-child(even) {
+      padding-left: 32px;
+      padding-right: 0;
+      border-left: 1px solid var(--border);
+    }
+
+    .treatment-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .treatment-head h3 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 21px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .treatment-num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .treatment-row p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink-secondary);
+      max-width: 48ch;
+    }
+
+    /* Fee Table */
+    .fee-table-wrap {
+      width: 100%;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .fee-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    .fee-table th,
+    .fee-table td {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .fee-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .fee-table th {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      background-color: var(--surface-tint);
+    }
+
+    .fee-code {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .fee-amount {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink);
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .fee-table th.num-col {
+      text-align: right;
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq-item summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 0;
+      font-size: 17px;
+      font-weight: 500;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-icon {
+      font-family: var(--font-mono);
+      font-size: 16px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .faq-item[open] .faq-icon::before {
+      content: "-";
+    }
+
+    .faq-item:not([open]) .faq-icon::before {
+      content: "+";
+    }
+
+    .faq-answer {
+      margin: 0 0 22px;
+      font-size: 15px;
+      color: var(--ink-secondary);
+      max-width: 68ch;
+    }
+
+    /* Staging Booking Modal */
+    .booking-dialog {
+      max-width: 480px;
+      width: calc(100% - 32px);
+      padding: 28px;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      background-color: var(--surface);
+      color: var(--ink);
+    }
+
+    .booking-dialog::backdrop {
+      background-color: rgba(20, 54, 43, 0.45);
+    }
+
+    .dialog-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .dialog-head h3 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 500;
+    }
+
+    .dialog-close {
+      border: 1px solid var(--border);
+      background-color: var(--ground);
+      color: var(--ink);
+      padding: 6px 10px;
+      border-radius: 4px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+    }
+
+    .slot-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin: 18px 0 20px;
+    }
+
+    .slot-btn {
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      background-color: var(--ground);
+      color: var(--ink);
+      font-family: var(--font-mono);
+      font-size: 13px;
+      text-align: left;
+    }
+
+    .slot-btn[aria-pressed="true"] {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: var(--surface);
+    }
+
+    .dialog-status {
+      margin: 0 0 18px;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      background-color: var(--surface-tint);
+      font-size: 14px;
+      color: var(--ink);
+    }
+
+    /* ================= BEFORE: BROKEN LEGACY ELEMENTOR SIMULATION ================= */
+    .before-shell {
+      padding-block: 48px 68px;
+    }
+
+    .before-intro {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 32px;
+      flex-wrap: wrap;
+    }
+
+    .before-intro h1 {
+      margin: 0 0 10px;
+      font-family: var(--font-display);
+      font-size: clamp(28px, 3.5vw, 38px);
+      font-weight: 500;
+      line-height: 1.15;
+    }
+
+    .before-intro p {
+      margin: 0;
+      color: var(--ink-secondary);
+      max-width: 60ch;
+    }
+
+    .warn-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 10px;
+      border: 1px solid var(--warn-border);
+      border-radius: 4px;
+      background-color: var(--warn-bg);
+      color: var(--warn-ink);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      white-space: nowrap;
+      font-variant-ligatures: none;
+    }
+
+    .broken-viewport-stage {
+      border: 1px solid var(--warn-border);
+      border-radius: 6px;
+      background-color: var(--surface);
+      overflow: hidden;
+      margin-bottom: 36px;
+    }
+
+    .broken-stage-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 18px;
+      background-color: var(--warn-bg);
+      border-bottom: 1px solid var(--warn-border);
+      flex-wrap: wrap;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--warn-ink);
+    }
+
+    .broken-canvas {
+      position: relative;
+      padding: 24px;
+      background-color: var(--ground);
+      overflow: hidden;
+    }
+
+    .broken-phone-frame {
+      position: relative;
+      max-width: 460px;
+      margin-inline: auto;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      background-color: var(--surface);
+      padding: 18px;
+      overflow: hidden;
+    }
+
+    .viewport-guide-line {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      right: 54px;
+      width: 1px;
+      border-right: 1px dashed var(--warn-ink);
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    .viewport-guide-tag {
+      position: absolute;
+      top: 10px;
+      right: 60px;
+      padding: 2px 6px;
+      background-color: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: 3px;
+      color: var(--warn-ink);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      white-space: nowrap;
+      z-index: 6;
+    }
+
+    .legacy-nav-broken {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      margin-right: -46px;
+    }
+
+    .legacy-h1-dup {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .legacy-clipped-btn {
+      display: inline-block;
+      padding: 10px 18px;
+      background-color: var(--ink);
+      color: var(--surface);
+      font-size: 13px;
+      white-space: nowrap;
+      border-radius: 3px;
+    }
+
+    .dead-gap-zone {
+      margin: 14px 0;
+      padding: 22px 12px;
+      border: 1px dashed var(--warn-border);
+      background-color: var(--warn-bg);
+      color: var(--warn-ink);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .legacy-spill-box {
+      padding: 16px;
+      border: 1px solid var(--warn-border);
+      background-color: var(--ground);
+      margin-left: -12px;
+      margin-right: -68px;
+    }
+
+    .legacy-spill-box h2 {
+      margin: 0 0 8px;
+      font-family: var(--font-display);
+      font-size: 22px;
+      line-height: 1.15;
+    }
+
+    .legacy-spill-box p {
+      margin: 0 0 12px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    .addon-bloat-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .addon-chip {
+      padding: 3px 8px;
+      border: 1px solid var(--warn-border);
+      border-radius: 3px;
+      background-color: var(--warn-bg);
+      color: var(--warn-ink);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      white-space: nowrap;
+    }
+
+    /* Diagnostic Ledger */
+    .ledger-table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .ledger-table th,
+    .ledger-table td {
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+      font-size: 14px;
+    }
+
+    .ledger-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .ledger-table th {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-secondary);
+      background-color: var(--surface-tint);
+    }
+
+    /* ================= DOSSIER: DOM & CWV LAB ================= */
+    .dossier-shell {
+      padding-block: 48px 68px;
+    }
+
+    .dossier-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+
+    .dossier-head h1 {
+      margin: 0 0 8px;
+      font-family: var(--font-display);
+      font-size: clamp(28px, 3.5vw, 38px);
+      font-weight: 500;
+      line-height: 1.15;
+    }
+
+    .dossier-head p {
+      margin: 0;
+      color: var(--ink-secondary);
+      max-width: 62ch;
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background-color: var(--surface);
+      overflow: hidden;
+      margin-bottom: 40px;
+    }
+
+    .metric-cell {
+      padding: 22px 24px;
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .metric-cell:nth-child(3n) {
+      border-right: 0;
+    }
+
+    .metric-cell:nth-last-child(-n+3) {
+      border-bottom: 0;
+    }
+
+    .metric-name {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-secondary);
+      margin-bottom: 8px;
+    }
+
+    .metric-delta {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 22px;
+      font-weight: 500;
+      color: var(--ink);
+      margin-bottom: 6px;
+      font-variant-numeric: tabular-nums;
+      font-variant-ligatures: none;
+    }
+
+    .metric-sub {
+      display: block;
+      font-size: 13px;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    /* Code Inspector */
+    .inspector-box {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background-color: var(--surface);
+      overflow: hidden;
+      margin-bottom: 40px;
+    }
+
+    .inspector-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 18px;
+      background-color: var(--surface-tint);
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .code-tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .code-tab {
+      border: 1px solid var(--border);
+      background-color: var(--surface);
+      color: var(--ink-secondary);
+      padding: 6px 12px;
+      border-radius: 4px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-variant-ligatures: none;
+    }
+
+    .code-tab[aria-selected="true"] {
+      background-color: var(--ink);
+      border-color: var(--ink);
+      color: var(--surface);
+    }
+
+    .code-file-path {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-secondary);
+      font-variant-ligatures: none;
+    }
+
+    .code-pre {
+      margin: 0;
+      padding: 20px;
+      background-color: var(--surface);
+      color: var(--ink);
+      font-family: var(--font-mono);
+      font-size: 13px;
+      line-height: 1.55;
+      overflow-x: auto;
+      max-width: 100%;
+      font-variant-ligatures: none;
+    }
+
+    /* Staging Handoff Checklist */
+    .checklist-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-top: 1px solid var(--border);
+    }
+
+    .check-row {
+      padding: 22px 24px 22px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .check-row:nth-child(even) {
+      padding-left: 24px;
+      padding-right: 0;
+      border-left: 1px solid var(--border);
+    }
+
+    .check-row h3 {
+      margin: 0 0 8px;
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 500;
+    }
+
+    .check-row p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    /* Footer */
+    .specimen-footer {
+      border-top: 1px solid var(--border);
+      background-color: var(--surface);
+      padding-block: 32px;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--ink-secondary);
+    }
+
+    .footer-inner p {
+      margin: 0;
+      max-width: 68ch;
+    }
+
+    .footer-meta {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink);
+      white-space: nowrap;
+      font-variant-ligatures: none;
+    }
+
+    /* ================= RESPONSIVE BREAKPOINTS ================= */
+    @media (max-width: 900px) {
+      .hero-flex {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 32px;
+      }
+
+      .facts-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .fact-cell {
+        padding: 18px 16px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .fact-cell:nth-child(odd) {
+        padding-left: 0;
+        border-left: 0;
+      }
+
+      .fact-cell:nth-last-child(-n+2) {
+        border-bottom: 0;
+      }
+
+      .metrics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .metric-cell:nth-child(3n) {
+        border-right: 1px solid var(--border);
+      }
+
+      .metric-cell:nth-child(2n) {
+        border-right: 0;
+      }
+
+      .metric-cell:nth-last-child(-n+3) {
+        border-bottom: 1px solid var(--border);
+      }
+
+      .metric-cell:nth-last-child(-n+2) {
+        border-bottom: 0;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding-inline: 20px;
+      }
+
+      .mode-bar-inner {
+        padding-block: 10px;
+        gap: 10px;
+      }
+
+      .mode-tabs {
+        width: 100%;
+      }
+
+      .mode-tab {
+        flex: 1 1 auto;
+        padding: 7px 10px;
+        font-size: 12px;
+        text-align: center;
+      }
+
+      .studio-header-inner {
+        padding-block: 16px;
+        gap: 14px;
+      }
+
+      .studio-nav {
+        gap: 16px;
+      }
+
+      .hero-section {
+        padding-block: 36px 40px;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .facts-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .fact-cell,
+      .fact-cell + .fact-cell {
+        padding: 16px 0;
+        border-left: 0;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .fact-cell:last-child {
+        border-bottom: 0;
+      }
+
+      .editorial-section {
+        padding-block: 44px;
+      }
+
+      .treatment-grid,
+      .checklist-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .treatment-row,
+      .treatment-row:nth-child(even),
+      .check-row,
+      .check-row:nth-child(even) {
+        padding: 20px 0;
+        border-left: 0;
+      }
+
+      .fee-table th,
+      .fee-table td {
+        padding: 12px 10px;
+        font-size: 13px;
+      }
+
+      .fee-table .col-duration {
+        display: none;
+      }
+
+      .ledger-table thead {
+        display: none;
+      }
+
+      .ledger-table,
+      .ledger-table tbody,
+      .ledger-table tr,
+      .ledger-table td {
+        display: block;
+        width: 100%;
+      }
+
+      .ledger-table tr {
+        padding: 14px 16px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .ledger-table tr:last-child {
+        border-bottom: 0;
+      }
+
+      .ledger-table td {
+        padding: 4px 0;
+        border: 0;
+      }
+
+      .metrics-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .metric-cell,
+      .metric-cell:nth-child(3n),
+      .metric-cell:nth-child(2n) {
+        border-right: 0;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .metric-cell:last-child {
+        border-bottom: 0;
+      }
+
+      .slot-list {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="mode-bar" aria-label="Specimen view switcher">
+    <div class="container mode-bar-inner">
+      <div class="specimen-identity">
+        <span class="specimen-tag">REFERENCE SPECIMEN</span>
+        <span>Northstar Dental Studio / Elementor Pro Rescue Lab</span>
+      </div>
+      <div class="mode-tabs" role="tablist" aria-label="Inspect rescue modes">
+        <button class="mode-tab" role="tab" id="tab-after" aria-selected="true" aria-controls="panel-after" data-mode="after">After: Clean Flexbox</button>
+        <button class="mode-tab" role="tab" id="tab-before" aria-selected="false" aria-controls="panel-before" data-mode="before">Before: Legacy Elementor</button>
+        <button class="mode-tab" role="tab" id="tab-dossier" aria-selected="false" aria-controls="panel-dossier" data-mode="dossier">DOM &amp; CWV Lab Dossier</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- MODE 1: AFTER (CLEAN ELEMENTOR FLEXBOX RESCUE) -->
+    <section id="panel-after" role="tabpanel" aria-labelledby="tab-after">
+      <div class="studio-header">
+        <div class="container studio-header-inner">
+          <a class="studio-wordmark" href="#panel-after">Northstar Dental Studio</a>
+          <nav class="studio-nav" aria-label="Studio sections">
+            <a href="#treatments">Treatments</a>
+            <a href="#fees">Fee Guide</a>
+            <a href="#faq">FAQ</a>
+            <button type="button" class="btn-primary" id="open-booking-nav">Book a Visit</button>
+          </nav>
+        </div>
+      </div>
+
+      <div class="hero-section">
+        <div class="container hero-flex">
+          <div class="hero-copy">
+            <h1>Preventive dentistry built around calm visits and clear fees.</h1>
+            <p class="hero-lead">Unrushed 75-minute hygiene visits, low-dose digital diagnostics, and upfront ADA fee transparency inside a quiet neighborhood studio.</p>
+            <div class="hero-actions">
+              <button type="button" class="btn-primary" id="open-booking-hero">Schedule an Exam</button>
+              <a class="btn-secondary" href="#fees">Review Fee Guide</a>
+            </div>
+          </div>
+          <div class="hero-media">
+            <img
+              class="hero-photo"
+              src="./assets/northstar-dental-studio.jpg"
+              alt="Northstar Dental Studio reception room with travertine desk, white oak shelving, and sage armchairs"
+              width="1376"
+              height="768"
+              fetchpriority="high"
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="facts-band" aria-label="Studio visit overview">
+        <div class="container facts-grid">
+          <div class="fact-cell">
+            <span class="fact-label">Studio Hours</span>
+            <span class="fact-value">Mon to Fri, 8:00 to 18:00</span>
+          </div>
+          <div class="fact-cell">
+            <span class="fact-label">Insurance</span>
+            <span class="fact-value">Direct electronic PPO filing</span>
+          </div>
+          <div class="fact-cell">
+            <span class="fact-label">Appointments</span>
+            <span class="fact-value">Same-week hygiene openings</span>
+          </div>
+          <div class="fact-cell">
+            <span class="fact-label">Diagnostics</span>
+            <span class="fact-value">Low-dose 3D digital imaging</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="editorial-section" id="treatments">
+        <div class="container">
+          <div class="section-head">
+            <h2>Clinical treatments structured around long-term enamel health</h2>
+            <p class="section-note">Refactored into native Elementor Flexbox containers with balanced spacing tokens and zero third-party slider or accordion plugins.</p>
+          </div>
+          <div class="treatment-grid">
+            <article class="treatment-row">
+              <div class="treatment-head">
+                <h3>Preventive Hygiene</h3>
+                <span class="treatment-num">01 / 75 MIN</span>
+              </div>
+              <p>Warm-water guided biofilm therapy, gentle ultrasonic scaling, full periodontal charting, and cavity risk screening without rushed chair turnover.</p>
+            </article>
+            <article class="treatment-row">
+              <div class="treatment-head">
+                <h3>Restorative Care</h3>
+                <span class="treatment-num">02 / ENAMEL</span>
+              </div>
+              <p>Minimally invasive tooth-colored composite restorations, ceramic inlays, and shade-matched all-ceramic crowns fabricated from digital impressions.</p>
+            </article>
+            <article class="treatment-row">
+              <div class="treatment-head">
+                <h3>Clear Aligners</h3>
+                <span class="treatment-num">03 / ARCH</span>
+              </div>
+              <p>Optical 3D arch scanning replaces putty trays, paired with clinician-reviewed movement plans and bi-monthly alignment checks.</p>
+            </article>
+            <article class="treatment-row">
+              <div class="treatment-head">
+                <h3>Implant Restoration</h3>
+                <span class="treatment-num">04 / TITANIUM</span>
+              </div>
+              <p>Custom zirconia abutments and single-tooth restorations coordinated closely with surgical partners for natural bite force distribution.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="editorial-section" id="fees">
+        <div class="container">
+          <div class="section-head">
+            <h2>Transparent standard fee schedule</h2>
+            <p class="section-note">Published ADA procedure codes and standard private fees so patients understand expected coverage before sitting in the chair.</p>
+          </div>
+          <div class="fee-table-wrap">
+            <table class="fee-table">
+              <thead>
+                <tr>
+                  <th scope="col">Code</th>
+                  <th scope="col">Procedure</th>
+                  <th scope="col" class="col-duration">Duration</th>
+                  <th scope="col" class="num-col">Standard Fee</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="fee-code">D0150</td>
+                  <td>Comprehensive New Patient Oral Evaluation</td>
+                  <td class="col-duration">45 min</td>
+                  <td class="fee-amount">$145</td>
+                </tr>
+                <tr>
+                  <td class="fee-code">D1110</td>
+                  <td>Adult Preventive Prophylaxis &amp; Polish</td>
+                  <td class="col-duration">45 min</td>
+                  <td class="fee-amount">$165</td>
+                </tr>
+                <tr>
+                  <td class="fee-code">D0210</td>
+                  <td>Full-Mouth Low-Dose Digital X-Ray Series</td>
+                  <td class="col-duration">20 min</td>
+                  <td class="fee-amount">$180</td>
+                </tr>
+                <tr>
+                  <td class="fee-code">D2391</td>
+                  <td>Single-Surface Composite Resin Restoration</td>
+                  <td class="col-duration">40 min</td>
+                  <td class="fee-amount">$240</td>
+                </tr>
+                <tr>
+                  <td class="fee-code">D2740</td>
+                  <td>All-Ceramic Porcelain Crown Fabrication</td>
+                  <td class="col-duration">90 min</td>
+                  <td class="fee-amount">$1,480</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="editorial-section" id="faq">
+        <div class="container">
+          <div class="section-head">
+            <h2>Common questions before your first visit</h2>
+            <p class="section-note">Semantic native disclosure controls replacing heavy third-party Elementor accordion JavaScript bundles.</p>
+          </div>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>
+                <span>Do you file PPO dental insurance directly on my behalf?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <p class="faq-answer">Yes. Our front desk submits electronic PPO claims at checkout and shares a plain written estimate of out-of-pocket costs before any restorative care begins.</p>
+            </details>
+            <details class="faq-item">
+              <summary>
+                <span>How long should I reserve for a first preventive exam?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <p class="faq-answer">Plan for 75 minutes. That covers digital X-rays, periodontal measurements, a full dentist exam, and gentle warm-water biofilm cleaning without rushing.</p>
+            </details>
+            <details class="faq-item">
+              <summary>
+                <span>How does the Elementor Flexbox rebuild stay safe when staff update copy?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+                <p class="faq-answer">Every Flexbox container uses boxed widths, explicit responsive flex-direction and mobile padding controls, and zero negative horizontal margins, so routine copy edits stay safely inside the viewport.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODE 2: BEFORE (BROKEN LEGACY ELEMENTOR SIMULATION) -->
+    <section id="panel-before" role="tabpanel" aria-labelledby="tab-before" hidden>
+      <div class="container before-shell">
+        <div class="before-intro">
+          <div>
+            <h1>Legacy Elementor Section Failure Simulation</h1>
+            <p>Visual reconstruction of the classic agency handoff breakdown inside a bounded 390px diagnostic frame: negative horizontal margins, stacked mobile padding, duplicate H1 tags, and four conflicting widget addon packs.</p>
+          </div>
+          <span class="warn-pill">68px Mobile Overflow Detected</span>
+        </div>
+
+        <div class="broken-viewport-stage" aria-label="Bounded simulation of broken legacy Elementor layout">
+          <div class="broken-stage-bar">
+            <span>SIMULATED 390px LEGACY VIEWPORT (CONTAINED FOR INSPECTION)</span>
+            <span>DOM: 2,480 nodes | Unused Addon CSS: +312 KB</span>
+          </div>
+          <div class="broken-canvas">
+            <div class="broken-phone-frame">
+              <div class="viewport-guide-line" aria-hidden="true"></div>
+              <span class="viewport-guide-tag">390px edge -&gt; 68px spill</span>
+
+              <div class="legacy-nav-broken">
+                <span class="legacy-h1-dup">Northstar Dental (H1 #1)</span>
+                <span class="legacy-clipped-btn">Book New Patient Appointment Today</span>
+              </div>
+
+              <div class="dead-gap-zone">
+                STACKED MOBILE PADDING GAP: section padding-top 140px + column padding-top 90px
+              </div>
+
+              <div class="legacy-spill-box">
+                <h2>Preventive dentistry built around calm visits (H1 #2 via eael-dual-color-header)</h2>
+                <p>Legacy section uses margin_mobile: -42px and widget _element_custom_width: 458px with _margin_mobile: -36px, pushing content past the 390px viewport edge.</p>
+                <span class="legacy-clipped-btn">Schedule an Exam (_element_custom_width: 458px)</span>
+              </div>
+
+              <div class="dead-gap-zone">
+                STACKED MOBILE PADDING GAP: section bottom 110px + next section top 110px
+              </div>
+
+              <div class="addon-bloat-strip" aria-label="Bloated addon stylesheets">
+                <span class="addon-chip">eael-dual-color-header (+84 KB)</span>
+                <span class="addon-chip">uael-infotable (+78 KB)</span>
+                <span class="addon-chip">jet-elements-slider (+96 KB)</span>
+                <span class="addon-chip">happy-accordion (+54 KB)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <table class="ledger-table" aria-label="Root cause breakdown of legacy Elementor issues">
+          <thead>
+            <tr>
+              <th scope="col">Failure Pattern</th>
+              <th scope="col">Observed Legacy Setting</th>
+              <th scope="col">Flexbox &amp; MU-Plugin Fix</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Horizontal Mobile Spill (68px)</strong></td>
+              <td class="mono">margin_mobile: -42px; _element_custom_width: 458px</td>
+              <td>Replaced legacy sections with boxed Flexbox containers (padding-inline: 20px, zero negative margins, fluid 100% mobile buttons).</td>
+            </tr>
+            <tr>
+              <td><strong>DOM Bloat (2,480 Modeled Nodes)</strong></td>
+              <td class="mono">37 legacy section/column wrappers (11 inner sections)</td>
+              <td>Flattened page tree with pure <span class="mono">elType: "container"</span> Flexbox nodes and <span class="mono">isInner: true</span> children (55 -&gt; 23 JSON nodes).</td>
+            </tr>
+            <tr>
+              <td><strong>Render-Blocking Addon CSS</strong></td>
+              <td class="mono">4 third-party widget packs (+312 KB unused CSS)</td>
+              <td>Rebuilt UI with core Elementor widgets and dequeued confirmed unused legacy addon handles at priority 100 strictly on <span class="mono">is_rescued_page()</span>.</td>
+            </tr>
+            <tr>
+              <td><strong>Delayed Hero LCP &amp; CLS</strong></td>
+              <td class="mono">Unsized custom crop, 5 Google Font families</td>
+              <td>Switched to registered <span class="mono">image_size: "full"</span>, filtered hero <span class="mono">&lt;img&gt;</span> via <span class="mono">wp_get_attachment_image_attributes</span>, and preloaded hero LCP in <span class="mono">wp_head</span>.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- MODE 3: DOM & CWV LAB DOSSIER -->
+    <section id="panel-dossier" role="tabpanel" aria-labelledby="tab-dossier" hidden>
+      <div class="container dossier-shell">
+        <div class="dossier-head">
+          <div>
+            <h1>DOM &amp; Core Web Vitals Lab Dossier</h1>
+            <p>Simulated local staging benchmark comparing the legacy Elementor Section fixture against the refactored Flexbox Container build and PHP 8.1+ asset hygiene MU-plugin.</p>
+          </div>
+          <span class="specimen-tag">LOCAL STAGING BENCHMARK</span>
+        </div>
+
+        <div class="metrics-grid" aria-label="Simulated staging lab benchmark metrics">
+          <div class="metric-cell">
+            <span class="metric-name">DOM Nodes (Local Lab Model)</span>
+            <span class="metric-delta">2,480 -&gt; 410</span>
+            <span class="metric-sub">-83.5% modeled rendered nodes</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-name">Unused Legacy Addon CSS</span>
+            <span class="metric-delta">312 KB -&gt; 0 KB</span>
+            <span class="metric-sub">Dequeued on is_rescued_page()</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-name">390px Mobile Overflow</span>
+            <span class="metric-delta">68 px -&gt; 0 px</span>
+            <span class="metric-sub">Verified scrollWidth === 390</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-name">Elementor JSON Nodes</span>
+            <span class="metric-delta">55 -&gt; 23 nodes</span>
+            <span class="metric-sub">37 -&gt; 0 legacy section/column wrappers</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-name">Heading Hierarchy</span>
+            <span class="metric-delta">3 H1s -&gt; 1 H1</span>
+            <span class="metric-sub">Strict H1 -&gt; H2 -&gt; H3 semantics</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-name">Hero LCP Strategy</span>
+            <span class="metric-delta">Full + Preload</span>
+            <span class="metric-sub">eager/high filter + wp_head preload</span>
+          </div>
+        </div>
+
+        <div class="inspector-box">
+          <div class="inspector-bar">
+            <div class="code-tabs" role="tablist" aria-label="Artifact source inspector">
+              <button type="button" class="code-tab" role="tab" aria-selected="true" data-snippet="before">Before JSON</button>
+              <button type="button" class="code-tab" role="tab" aria-selected="false" data-snippet="after">After Flexbox JSON</button>
+              <button type="button" class="code-tab" role="tab" aria-selected="false" data-snippet="php">PHP 8.1+ MU-Plugin</button>
+            </div>
+            <span class="code-file-path" id="snippet-path">elementor-kit/before-legacy-sections.json</span>
+          </div>
+          <pre class="code-pre" id="snippet-output"></pre>
+        </div>
+
+        <div class="section-head">
+          <h2>Staging-first handoff checklist</h2>
+          <p class="section-note">Standard engineering gates verified on staging before pushing any Elementor Pro refactor to production.</p>
+        </div>
+        <div class="checklist-grid">
+          <div class="check-row">
+            <h3>1. Full Staging Clone &amp; Baseline</h3>
+            <p>Snapshot database, export legacy Elementor JSON templates, record DOM node counts, and capture 1440px, 768px, and 390px screenshots.</p>
+          </div>
+          <div class="check-row">
+            <h3>2. Flexbox Container Conversion</h3>
+            <p>Replace nested sections and columns with boxed Flexbox containers, bind Global Colors and Typography, and remove every negative horizontal margin.</p>
+          </div>
+          <div class="check-row">
+            <h3>3. PHP 8.1+ MU-Plugin Asset Hygiene</h3>
+            <p>Deploy strict-typed MU-plugin with priority-100 conditional dequeue, hero LCP preload link, font-display swap, and WP emoji/oEmbed cleanup.</p>
+          </div>
+          <div class="check-row">
+            <h3>4. Breakpoint QA &amp; Editor Lock-In</h3>
+            <p>Verify zero horizontal overflow at 390px, test Elementor editor compatibility, and document safe copy-editing boundaries for clinic staff.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="specimen-footer">
+    <div class="container footer-inner">
+      <p>Northstar Dental Studio is a fictional reference engineering specimen and local staging lab benchmark created to demonstrate Elementor Pro Flexbox Container refactoring, mobile layout rescue, and Core Web Vitals repair methodology.</p>
+      <span class="footer-meta">SPECIMEN E / FLEXBOX + PHP 8.1+</span>
+    </div>
+  </footer>
+
+  <dialog class="booking-dialog" id="booking-dialog" aria-labelledby="booking-dialog-title">
+    <div class="dialog-head">
+      <h3 id="booking-dialog-title">Staging Appointment Preview</h3>
+      <button type="button" class="dialog-close" id="close-booking">Close</button>
+    </div>
+    <p style="margin: 0; font-size: 14px; color: var(--ink-secondary);">Interactive non-submitting booking preview for the fictional Northstar Dental Studio specimen. Select a sample morning opening:</p>
+    <div class="slot-list" role="group" aria-label="Sample visit times">
+      <button type="button" class="slot-btn" aria-pressed="true" data-slot="Tue 09:00 / New Patient Exam">Tue 09:00 (75m)</button>
+      <button type="button" class="slot-btn" aria-pressed="false" data-slot="Wed 10:30 / Hygiene Visit">Wed 10:30 (75m)</button>
+      <button type="button" class="slot-btn" aria-pressed="false" data-slot="Thu 14:00 / Consult">Thu 14:00 (45m)</button>
+      <button type="button" class="slot-btn" aria-pressed="false" data-slot="Fri 08:30 / New Patient Exam">Fri 08:30 (75m)</button>
+    </div>
+    <p class="dialog-status" id="slot-status">Selected sample opening: Tue 09:00 / New Patient Exam (staging preview only; no form data is transmitted).</p>
+    <button type="button" class="btn-primary" id="confirm-slot" style="width: 100%;">Done Inspecting Modal</button>
+  </dialog>
+
+  <script>
+    (function () {
+      const modeTabs = document.querySelectorAll('.mode-tab');
+      const panels = {
+        after: document.getElementById('panel-after'),
+        before: document.getElementById('panel-before'),
+        dossier: document.getElementById('panel-dossier')
+      };
+
+      function setMode(mode) {
+        modeTabs.forEach((tab) => {
+          const active = tab.dataset.mode === mode;
+          tab.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        Object.keys(panels).forEach((key) => {
+          panels[key].hidden = key !== mode;
+        });
+      }
+
+      modeTabs.forEach((tab) => {
+        tab.addEventListener('click', () => setMode(tab.dataset.mode));
+      });
+
+      const snippets = {
+        before: {
+          path: 'elementor-kit/before-legacy-sections.json',
+          code: `{
+  "id": "leg_sec_hero",
+  "elType": "section",
+  "settings": {
+    "padding_mobile": { "top": "140", "bottom": "110" },
+    "margin_mobile": { "right": "-42", "left": "-42" }
+  },
+  "elements": [{
+    "elType": "column",
+    "elements": [{
+      "elType": "section", "isInner": true,
+      "elements": [{
+        "elType": "column",
+        "elements": [{
+          "widgetType": "eael-dual-color-header",
+          "settings": { "title_tag": "h1" }
+        }]
+      }]
+    }, {
+      "elType": "section", "isInner": true,
+      "elements": [{
+        "elType": "column",
+        "elements": [{
+          "widgetType": "button",
+          "settings": {
+            "_element_width": "initial",
+            "_element_custom_width": { "unit": "px", "size": 458 },
+            "_margin_mobile": { "right": "-36", "left": "0" }
+          }
+        }]
+      }]
+    }]
+  }]
+}`
+        },
+        after: {
+          path: 'elementor-kit/after-flexbox-containers.json',
+          code: `{
+  "id": "ns_ctr_hero",
+  "elType": "container",
+  "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "padding_mobile": { "top": "40", "right": "20", "left": "20" },
+    "margin": { "top": "0", "right": "0", "left": "0" }
+  },
+  "elements": [{
+    "id": "ns_ctr_hero_media",
+    "elType": "container",
+    "isInner": true,
+    "elements": [{
+      "id": "ns_w_hero_img",
+      "widgetType": "image",
+      "settings": { "image": { "id": 412 }, "image_size": "full" }
+    }]
+  }]
+}`
+        },
+        php: {
+          path: 'elementor-kit/mu-plugin/northstar-elementor-hygiene.php',
+          code: `<?php
+declare(strict_types=1);
+
+namespace Northstar\\ElementorHygiene;
+
+if ( ! defined( 'ABSPATH' ) ) { exit; }
+
+public static function is_rescued_page(): bool {
+    if ( is_admin() || self::is_elementor_editor_or_preview() || ! is_singular() ) {
+        return false;
+    }
+    return '1' === (string) get_post_meta( get_queried_object_id(), '_northstar_flexbox_rescued', true );
+}
+
+add_action( 'wp_enqueue_scripts', [ HygieneController::class, 'dequeue_unused_assets' ], 100 );
+add_action( 'wp_head', [ HygieneController::class, 'print_hero_lcp_preload' ], 2 );
+add_action( 'wp', [ HygieneController::class, 'strip_wp_head_overhead' ] );
+add_filter( 'wp_get_attachment_image_attributes', [ HygieneController::class, 'filter_hero_image_attributes' ], 20, 3 );`
+        }
+      };
+
+      const snippetPath = document.getElementById('snippet-path');
+      const snippetOutput = document.getElementById('snippet-output');
+      const codeTabs = document.querySelectorAll('.code-tab');
+
+      function setSnippet(key) {
+        const entry = snippets[key];
+        snippetPath.textContent = entry.path;
+        snippetOutput.textContent = entry.code;
+        codeTabs.forEach((btn) => {
+          btn.setAttribute('aria-selected', btn.dataset.snippet === key ? 'true' : 'false');
+        });
+      }
+
+      codeTabs.forEach((btn) => {
+        btn.addEventListener('click', () => setSnippet(btn.dataset.snippet));
+      });
+      setSnippet('before');
+
+      const dialog = document.getElementById('booking-dialog');
+      const openBtns = [
+        document.getElementById('open-booking-nav'),
+        document.getElementById('open-booking-hero')
+      ];
+      const closeBtn = document.getElementById('close-booking');
+      const confirmBtn = document.getElementById('confirm-slot');
+      const slotBtns = document.querySelectorAll('.slot-btn');
+      const slotStatus = document.getElementById('slot-status');
+
+      openBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (typeof dialog.showModal === 'function') {
+            dialog.showModal();
+          }
+        });
+      });
+
+      [closeBtn, confirmBtn].forEach((btn) => {
+        btn.addEventListener('click', () => dialog.close());
+      });
+
+      slotBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          slotBtns.forEach((item) => item.setAttribute('aria-pressed', 'false'));
+          btn.setAttribute('aria-pressed', 'true');
+          slotStatus.textContent = 'Selected sample opening: ' + btn.dataset.slot + ' (staging preview only; no form data is transmitted).';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

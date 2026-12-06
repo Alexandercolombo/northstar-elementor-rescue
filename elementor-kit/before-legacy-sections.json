@@ -1,0 +1,479 @@
+{
+  "version": "0.4",
+  "title": "Northstar Dental Studio - Legacy Elementor Sections (Before Rescue)",
+  "type": "page",
+  "meta": {
+    "specimen_status": "fictional_reference_fixture",
+    "layout_engine": "legacy_section_column",
+    "simulated_dom_nodes": 2480,
+    "simulated_unused_addon_css_kb": 312,
+    "simulated_mobile_overflow_px": 68,
+    "active_addon_packs": [
+      "essential-addons-for-elementor-lite",
+      "ultimate-elementor",
+      "jet-elements",
+      "happy-elementor-addons"
+    ]
+  },
+  "content": [
+    {
+      "id": "leg_sec_header",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "gap": "extended",
+        "padding": { "unit": "px", "top": "28", "right": "48", "bottom": "28", "left": "48", "isLinked": false },
+        "padding_mobile": { "unit": "px", "top": "40", "right": "24", "bottom": "40", "left": "24", "isLinked": false },
+        "margin_mobile": { "unit": "px", "top": "0", "right": "-32", "bottom": "0", "left": "-32", "isLinked": false }
+      },
+      "elements": [
+        {
+          "id": "leg_col_nav_brand",
+          "elType": "column",
+          "settings": { "_column_size": 33 },
+          "elements": [
+            {
+              "id": "leg_inner_nav_wrap",
+              "elType": "section",
+              "isInner": true,
+              "settings": { "structure": "20" },
+              "elements": [
+                {
+                  "id": "leg_inner_col_logo",
+                  "elType": "column",
+                  "settings": { "_column_size": 50 },
+                  "elements": [
+                    {
+                      "id": "leg_w_logo_h1",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Northstar Dental Studio",
+                        "header_size": "h1",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "leg_inner_col_cta_dup",
+                  "elType": "column",
+                  "settings": { "_column_size": 50 },
+                  "elements": [
+                    {
+                      "id": "leg_w_cta_wide",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Book New Patient Appointment Today",
+                        "_element_width": "initial",
+                        "_element_custom_width": { "unit": "px", "size": 438 },
+                        "_margin_mobile": { "unit": "px", "top": "0", "right": "-48", "bottom": "0", "left": "0", "isLinked": false }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leg_col_nav_spacer",
+          "elType": "column",
+          "settings": { "_column_size": 67 },
+          "elements": [
+            {
+              "id": "leg_w_spacer_1",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": { "space": { "unit": "px", "size": 64 } }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leg_sec_hero",
+      "elType": "section",
+      "settings": {
+        "structure": "20",
+        "padding": { "unit": "px", "top": "120", "right": "60", "bottom": "120", "left": "60", "isLinked": false },
+        "padding_mobile": { "unit": "px", "top": "140", "right": "0", "bottom": "110", "left": "0", "isLinked": false },
+        "margin": { "unit": "px", "top": "0", "right": "-64", "bottom": "0", "left": "-64", "isLinked": false },
+        "margin_mobile": { "unit": "px", "top": "0", "right": "-42", "bottom": "0", "left": "-42", "isLinked": false }
+      },
+      "elements": [
+        {
+          "id": "leg_col_hero_left",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "padding_mobile": { "unit": "px", "top": "90", "right": "30", "bottom": "80", "left": "30", "isLinked": false }
+          },
+          "elements": [
+            {
+              "id": "leg_inner_hero_copy",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "structure": "10",
+                "margin": { "unit": "px", "top": "0", "right": "-28", "bottom": "0", "left": "-28", "isLinked": false }
+              },
+              "elements": [
+                {
+                  "id": "leg_inner_col_hero_copy",
+                  "elType": "column",
+                  "settings": { "_column_size": 100 },
+                  "elements": [
+                    {
+                      "id": "leg_w_eael_dual_head",
+                      "elType": "widget",
+                      "widgetType": "eael-dual-color-header",
+                      "settings": {
+                        "eael_dch_first_title": "Preventive dentistry",
+                        "eael_dch_last_title": "built around calm visits",
+                        "title_tag": "h1",
+                        "typography_font_family": "Cormorant Garamond"
+                      }
+                    },
+                    {
+                      "id": "leg_w_hero_text",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Unrushed hygiene visits, digital diagnostics, and plain fee schedules in a calm neighborhood clinic.</p>",
+                        "typography_font_family": "Poppins"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "leg_inner_hero_btns",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "structure": "20",
+                "margin_mobile": { "unit": "px", "top": "24", "right": "-38", "bottom": "0", "left": "-20", "isLinked": false }
+              },
+              "elements": [
+                {
+                  "id": "leg_inner_col_btn1",
+                  "elType": "column",
+                  "settings": { "_column_size": 50 },
+                  "elements": [
+                    {
+                      "id": "leg_w_hero_btn1",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Schedule an Exam",
+                        "_element_width": "initial",
+                        "_element_custom_width": { "unit": "px", "size": 458 },
+                        "_margin_mobile": { "unit": "px", "top": "0", "right": "-36", "bottom": "0", "left": "0", "isLinked": false }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "leg_inner_col_btn2",
+                  "elType": "column",
+                  "settings": { "_column_size": 50 },
+                  "elements": [
+                    {
+                      "id": "leg_w_hero_btn2",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Review Fee Guide"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leg_col_hero_right",
+          "elType": "column",
+          "settings": { "_column_size": 50 },
+          "elements": [
+            {
+              "id": "leg_inner_hero_media",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "structure": "10",
+                "margin": { "unit": "px", "top": "-48", "right": "-54", "bottom": "0", "left": "0", "isLinked": false }
+              },
+              "elements": [
+                {
+                  "id": "leg_inner_col_media",
+                  "elType": "column",
+                  "settings": { "_column_size": 100 },
+                  "elements": [
+                    {
+                      "id": "leg_w_hero_image",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": { "url": "./assets/northstar-dental-studio.jpg", "id": 412 },
+                        "image_size": "custom",
+                        "image_custom_dimension": { "width": "", "height": "" }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leg_sec_services",
+      "elType": "section",
+      "settings": {
+        "structure": "40",
+        "padding_mobile": { "unit": "px", "top": "110", "right": "16", "bottom": "110", "left": "16", "isLinked": false }
+      },
+      "elements": [
+        {
+          "id": "leg_col_srv_1",
+          "elType": "column",
+          "settings": { "_column_size": 25 },
+          "elements": [
+            {
+              "id": "leg_inner_srv_1",
+              "elType": "section",
+              "isInner": true,
+              "settings": { "structure": "10" },
+              "elements": [
+                {
+                  "id": "leg_inner_col_srv_1",
+                  "elType": "column",
+                  "settings": { "_column_size": 100 },
+                  "elements": [
+                    {
+                      "id": "leg_w_jet_slider",
+                      "elType": "widget",
+                      "widgetType": "jet-elements-slider",
+                      "settings": {
+                        "items": [
+                          { "title": "Preventive Hygiene", "desc": "Guided biofilm therapy and periodontal charting." },
+                          { "title": "Restorative Care", "desc": "Ceramic inlays, composite bonding, and crowns." }
+                        ],
+                        "autoplay": "yes"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leg_col_srv_2",
+          "elType": "column",
+          "settings": { "_column_size": 25 },
+          "elements": [
+            {
+              "id": "leg_inner_srv_2",
+              "elType": "section",
+              "isInner": true,
+              "settings": { "structure": "10" },
+              "elements": [
+                {
+                  "id": "leg_inner_col_srv_2",
+                  "elType": "column",
+                  "settings": { "_column_size": 100 },
+                  "elements": [
+                    {
+                      "id": "leg_w_srv_spacer",
+                      "elType": "widget",
+                      "widgetType": "spacer",
+                      "settings": { "space": { "unit": "px", "size": 48 } }
+                    },
+                    {
+                      "id": "leg_w_srv_title_2",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": { "title": "Restorative Care", "header_size": "h1" }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leg_col_srv_3",
+          "elType": "column",
+          "settings": { "_column_size": 25 },
+          "elements": [
+            {
+              "id": "leg_inner_srv_3",
+              "elType": "section",
+              "isInner": true,
+              "settings": { "structure": "10" },
+              "elements": [
+                {
+                  "id": "leg_inner_col_srv_3",
+                  "elType": "column",
+                  "settings": { "_column_size": 100 },
+                  "elements": [
+                    {
+                      "id": "leg_w_srv_title_3",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": { "title": "Clear Aligners", "header_size": "h4" }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leg_col_srv_4",
+          "elType": "column",
+          "settings": { "_column_size": 25 },
+          "elements": [
+            {
+              "id": "leg_inner_srv_4",
+              "elType": "section",
+              "isInner": true,
+              "settings": { "structure": "10" },
+              "elements": [
+                {
+                  "id": "leg_inner_col_srv_4",
+                  "elType": "column",
+                  "settings": { "_column_size": 100 },
+                  "elements": [
+                    {
+                      "id": "leg_w_srv_title_4",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": { "title": "Implant Restoration", "header_size": "h4" }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leg_sec_fees",
+      "elType": "section",
+      "settings": {
+        "structure": "10",
+        "margin_mobile": { "unit": "px", "top": "0", "right": "-44", "bottom": "0", "left": "-44", "isLinked": false }
+      },
+      "elements": [
+        {
+          "id": "leg_col_fees",
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "id": "leg_inner_fees",
+              "elType": "section",
+              "isInner": true,
+              "settings": { "structure": "10" },
+              "elements": [
+                {
+                  "id": "leg_inner_col_fees",
+                  "elType": "column",
+                  "settings": { "_column_size": 100 },
+                  "elements": [
+                    {
+                      "id": "leg_w_uael_table",
+                      "elType": "widget",
+                      "widgetType": "uael-infotable",
+                      "settings": {
+                        "table_title": "Standard Fee Schedule",
+                        "_element_width": "initial",
+                        "_element_custom_width": { "unit": "px", "size": 520 },
+                        "typography_font_family": "Montserrat"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leg_sec_faq",
+      "elType": "section",
+      "settings": {
+        "structure": "10",
+        "padding_mobile": { "unit": "px", "top": "130", "right": "20", "bottom": "120", "left": "20", "isLinked": false }
+      },
+      "elements": [
+        {
+          "id": "leg_col_faq",
+          "elType": "column",
+          "settings": { "_column_size": 100 },
+          "elements": [
+            {
+              "id": "leg_inner_faq_wrap",
+              "elType": "section",
+              "isInner": true,
+              "settings": { "structure": "10" },
+              "elements": [
+                {
+                  "id": "leg_inner_col_faq_wrap",
+                  "elType": "column",
+                  "settings": { "_column_size": 100 },
+                  "elements": [
+                    {
+                      "id": "leg_w_faq_spacer",
+                      "elType": "widget",
+                      "widgetType": "spacer",
+                      "settings": { "space": { "unit": "px", "size": 56 } }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "leg_inner_faq_nested",
+              "elType": "section",
+              "isInner": true,
+              "settings": { "structure": "10" },
+              "elements": [
+                {
+                  "id": "leg_inner_col_faq_deep",
+                  "elType": "column",
+                  "settings": { "_column_size": 100 },
+                  "elements": [
+                    {
+                      "id": "leg_w_happy_accordion",
+                      "elType": "widget",
+                      "widgetType": "happy-addons-accordion",
+                      "settings": {
+                        "tabs": [
+                          { "title": "Do you file PPO dental insurance directly?", "content": "Yes, our desk submits PPO claims electronically at checkout." },
+                          { "title": "How long is a first preventive exam?", "content": "New patient exams and hygiene take 75 minutes with digital X-rays." }
+                        ],
+                        "typography_font_family": "Lato"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

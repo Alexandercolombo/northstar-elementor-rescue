@@ -1,0 +1,288 @@
+{
+  "version": "0.4",
+  "title": "Northstar Dental Studio - Elementor Flexbox Container Rescue (After)",
+  "type": "page",
+  "meta": {
+    "specimen_status": "fictional_reference_fixture",
+    "layout_engine": "elementor_flexbox_container",
+    "simulated_dom_nodes": 410,
+    "simulated_unused_addon_css_kb": 0,
+    "simulated_mobile_overflow_px": 0,
+    "active_addon_packs": []
+  },
+  "content": [
+    {
+      "id": "ns_ctr_hero",
+      "elType": "container",
+      "settings": {
+        "container_type": "flex",
+        "content_width": "boxed",
+        "boxed_width": { "unit": "px", "size": 1200 },
+        "flex_direction": "row",
+        "flex_direction_tablet": "column",
+        "flex_direction_mobile": "column",
+        "flex_align_items": "center",
+        "flex_gap": { "unit": "px", "column": "48", "row": "32" },
+        "padding": { "unit": "px", "top": "72", "right": "32", "bottom": "72", "left": "32", "isLinked": false },
+        "padding_mobile": { "unit": "px", "top": "40", "right": "20", "bottom": "40", "left": "20", "isLinked": false },
+        "margin": { "unit": "px", "top": "0", "right": "0", "bottom": "0", "left": "0", "isLinked": true },
+        "background_color": "#F4F6F3"
+      },
+      "elements": [
+        {
+          "id": "ns_ctr_hero_copy",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "container_type": "flex",
+            "content_width": "full",
+            "width": { "unit": "%", "size": 46 },
+            "width_tablet": { "unit": "%", "size": 100 },
+            "width_mobile": { "unit": "%", "size": 100 },
+            "flex_direction": "column",
+            "flex_gap": { "unit": "px", "column": "20", "row": "20" }
+          },
+          "elements": [
+            {
+              "id": "ns_w_hero_h1",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Preventive dentistry built around calm visits and clear fees.",
+                "header_size": "h1",
+                "title_color": "#14362B"
+              }
+            },
+            {
+              "id": "ns_w_hero_lead",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Unrushed hygiene appointments, low-dose digital diagnostics, and upfront fee transparency in a quiet neighborhood studio.</p>"
+              }
+            },
+            {
+              "id": "ns_w_hero_cta",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Schedule an Exam",
+                "link": { "url": "#booking", "is_external": "", "nofollow": "" },
+                "button_type": "default",
+                "align_mobile": "justify"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ns_ctr_hero_media",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "container_type": "flex",
+            "content_width": "full",
+            "width": { "unit": "%", "size": 54 },
+            "width_tablet": { "unit": "%", "size": 100 },
+            "width_mobile": { "unit": "%", "size": 100 }
+          },
+          "elements": [
+            {
+              "id": "ns_w_hero_img",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "./assets/northstar-dental-studio.jpg",
+                  "id": 412,
+                  "alt": "Northstar Dental Studio reception room with travertine desk, oak shelving, and sage seating"
+                },
+                "image_size": "full"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ns_ctr_services",
+      "elType": "container",
+      "settings": {
+        "container_type": "flex",
+        "content_width": "boxed",
+        "boxed_width": { "unit": "px", "size": 1200 },
+        "flex_direction": "column",
+        "flex_gap": { "unit": "px", "column": "32", "row": "32" },
+        "padding": { "unit": "px", "top": "64", "right": "32", "bottom": "64", "left": "32", "isLinked": false },
+        "padding_mobile": { "unit": "px", "top": "40", "right": "20", "bottom": "40", "left": "20", "isLinked": false }
+      },
+      "elements": [
+        {
+          "id": "ns_w_srv_h2",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Clinical treatments structured around long-term enamel health",
+            "header_size": "h2",
+            "title_color": "#14362B"
+          }
+        },
+        {
+          "id": "ns_ctr_srv_grid",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "container_type": "flex",
+            "flex_direction": "row",
+            "flex_wrap": "wrap",
+            "flex_direction_mobile": "column",
+            "flex_gap": { "unit": "px", "column": "24", "row": "24" }
+          },
+          "elements": [
+            {
+              "id": "ns_w_srv_list",
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "settings": {
+                "icon_list": [
+                  { "text": "Preventive Hygiene: Warm-water biofilm therapy and full periodontal charting." },
+                  { "text": "Restorative Care: Tooth-colored composite bonding, ceramic inlays, and crowns." },
+                  { "text": "Clear Aligners: Digital 3D arch scanning with bi-monthly clinical check-ins." },
+                  { "text": "Implant Restoration: Custom titanium and zirconia single-tooth restorations." }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ns_ctr_fees",
+      "elType": "container",
+      "settings": {
+        "container_type": "flex",
+        "content_width": "boxed",
+        "boxed_width": { "unit": "px", "size": 1200 },
+        "flex_direction": "column",
+        "flex_gap": { "unit": "px", "column": "24", "row": "24" },
+        "padding": { "unit": "px", "top": "56", "right": "32", "bottom": "56", "left": "32", "isLinked": false },
+        "padding_mobile": { "unit": "px", "top": "36", "right": "20", "bottom": "36", "left": "20", "isLinked": false }
+      },
+      "elements": [
+        {
+          "id": "ns_w_fees_h2",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Transparent standard fee schedule",
+            "header_size": "h2",
+            "title_color": "#14362B"
+          }
+        },
+        {
+          "id": "ns_w_fees_html",
+          "elType": "widget",
+          "widgetType": "html",
+          "settings": {
+            "html": "<table class=\"ns-fee-table\"><thead><tr><th>ADA Code</th><th>Procedure</th><th>Duration</th><th>Standard Fee</th></tr></thead><tbody><tr><td>D0150</td><td>Comprehensive Oral Evaluation</td><td>45 min</td><td>$145</td></tr><tr><td>D1110</td><td>Adult Preventive Prophylaxis</td><td>45 min</td><td>$165</td></tr><tr><td>D2391</td><td>Single-Surface Composite Filling</td><td>40 min</td><td>$240</td></tr><tr><td>D2740</td><td>All-Ceramic Porcelain Crown</td><td>90 min</td><td>$1,480</td></tr></tbody></table>"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_ctr_faq",
+      "elType": "container",
+      "settings": {
+        "container_type": "flex",
+        "content_width": "boxed",
+        "boxed_width": { "unit": "px", "size": 1200 },
+        "flex_direction": "column",
+        "flex_gap": { "unit": "px", "column": "20", "row": "20" },
+        "padding": { "unit": "px", "top": "56", "right": "32", "bottom": "72", "left": "32", "isLinked": false },
+        "padding_mobile": { "unit": "px", "top": "36", "right": "20", "bottom": "48", "left": "20", "isLinked": false }
+      },
+      "elements": [
+        {
+          "id": "ns_w_faq_h2",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Common questions before your first visit",
+            "header_size": "h2",
+            "title_color": "#14362B"
+          }
+        },
+        {
+          "id": "ns_w_faq_acc",
+          "elType": "widget",
+          "widgetType": "nested-accordion",
+          "settings": {
+            "items": [
+              { "_id": "faq_1", "item_title": "Do you file PPO dental insurance directly?" },
+              { "_id": "faq_2", "item_title": "How long is a new patient exam and cleaning?" },
+              { "_id": "faq_3", "item_title": "Can staff edit page copy without breaking mobile spacing?" }
+            ]
+          },
+          "elements": [
+            {
+              "id": "ns_ctr_faq_item_1",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "Do you file PPO dental insurance directly?",
+                "content_width": "full"
+              },
+              "elements": [
+                {
+                  "id": "ns_w_faq_ans_1",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Yes. We submit electronic PPO claims on your behalf and verify out-of-pocket estimates before treatment begins.</p>"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ns_ctr_faq_item_2",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "How long is a new patient exam and cleaning?",
+                "content_width": "full"
+              },
+              "elements": [
+                {
+                  "id": "ns_w_faq_ans_2",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Plan for 75 minutes, including low-dose digital X-rays, periodontal measurements, and gentle biofilm hygiene.</p>"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ns_ctr_faq_item_3",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "_title": "Can staff edit page copy without breaking mobile spacing?",
+                "content_width": "full"
+              },
+              "elements": [
+                {
+                  "id": "ns_w_faq_ans_3",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Yes. Every container uses boxed widths, explicit responsive flex-direction and mobile padding settings, and zero negative margins, so routine copy edits stay inside the viewport.</p>"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
