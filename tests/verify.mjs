@@ -249,8 +249,16 @@ check('Elementor Google Fonts filter scoped via is_rescued_page() & font-display
 check('PHP braces balanced', openBraces > 0 && openBraces === closeBraces, `${openBraces} pairs`);
 
 // 3. Local photography existence
-check('Preview local studio image exists', fileExists('preview/assets/northstar-dental-studio.jpg'));
-check('Slides local studio image exists', fileExists('slides/assets/northstar-dental-studio.jpg'));
+const requiredPhotos = [
+  'northstar-dental-studio.jpg',
+  'northstar-consultation.jpg',
+  'northstar-treatment-suite.jpg',
+  'northstar-details.jpg'
+];
+for (const photo of requiredPhotos) {
+  check(`Preview local photo exists (${photo})`, fileExists(`preview/assets/${photo}`));
+  check(`Slides local photo exists (${photo})`, fileExists(`slides/assets/${photo}`));
+}
 
 // 4. HTML craft-floor, noindex, no pure #FFFFFF, no forbidden patterns, slide dimensions
 const htmlFiles = [
@@ -274,7 +282,13 @@ const previewHtml = readUtf8('preview/index.html');
 check('preview/index.html enforces max-width 100% & overflow-x: clip', /html,\s*body\s*\{[\s\S]*?max-width:\s*100%;[\s\S]*?overflow-x:\s*clip;/.test(previewHtml));
 check('preview/index.html includes ::selection, :focus-visible & prefers-reduced-motion', previewHtml.includes('::selection') && previewHtml.includes(':focus-visible') && previewHtml.includes('prefers-reduced-motion'));
 
-for (const slideRel of ['slides/slide-1.html', 'slides/slide-2.html', 'slides/slide-3.html']) {
+const slide1Html = readUtf8('slides/slide-1.html');
+check(
+  'slides/slide-1.html locks 1600x1200 full-bleed cover canvas with overflow: hidden',
+  /width:\s*1600px;[\s\S]*?height:\s*1200px;[\s\S]*?overflow:\s*hidden;/.test(slide1Html)
+);
+
+for (const slideRel of ['slides/slide-2.html', 'slides/slide-3.html']) {
   const slideHtml = readUtf8(slideRel);
   check(
     `${slideRel} locks 1600x1200 canvas with overflow: hidden and 72px padding`,

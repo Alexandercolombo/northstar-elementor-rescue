@@ -4,23 +4,30 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=1600, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
-  <title>Northstar Dental Studio | Slide 1 Before &amp; After</title>
+  <title>Northstar Dental Studio | Slide 1 Elementor Pro Rescue Showcase</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
     :root {
-      --ground: #F4F6F3;
-      --surface: #FBFDFB;
-      --surface-tint: #EAEFE9;
-      --ink: #14362B;
-      --ink-secondary: #435B52;
-      --accent: #1E6B5C;
-      --border: #D5DDD6;
-      --border-strong: #B8C4BA;
-      --warn-ink: #8C3B2B;
-      --warn-bg: #F7ECE9;
-      --warn-border: #DFC3BC;
+      --canvas-emerald: #0D382B;
+      --canvas-emerald-panel: #154D3C;
+      --canvas-emerald-border: #3E7F6A;
+      --pill-emerald: #175C47;
+      --pill-border: #6CD0AE;
+      --pill-mint: #7CE8C1;
+      --ground: #F4F9F7;
+      --surface: #FBFDFC;
+      --surface-tint: #E6F0EC;
+      --ink: #0F3D2E;
+      --ink-secondary: #3E5950;
+      --accent: #0F3D2E;
+      --accent-mid: #1D6B53;
+      --warm: #C96A40;
+      --border: #D3E0DB;
+      --border-strong: #B0C5BD;
+      --bezel-dark: #072119;
+      --bezel-stroke: #32705C;
       --font-display: 'Fraunces', Georgia, serif;
       --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-mono: 'JetBrains Mono', ui-monospace, monospace;
@@ -35,8 +42,8 @@
       width: 1600px;
       height: 1200px;
       overflow: hidden;
-      background-color: var(--ground);
-      color: var(--ink);
+      background-color: var(--canvas-emerald);
+      color: var(--ground);
       font-family: var(--font-body);
       -webkit-font-smoothing: antialiased;
     }
@@ -47,616 +54,847 @@
       font-variant-ligatures: none;
     }
 
-    .slide {
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .cover {
       width: 1600px;
       height: 1200px;
-      padding: 72px;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      gap: 24px;
-    }
-
-    .slide-header {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 32px;
-      flex-shrink: 0;
-    }
-
-    .slide-header h1 {
-      margin: 0 0 6px;
-      font-family: var(--font-display);
-      font-size: 42px;
-      font-weight: 500;
-      line-height: 1.08;
-      letter-spacing: -0.025em;
-    }
-
-    .slide-subtitle {
-      margin: 0;
-      font-size: 17px;
-      color: var(--ink-secondary);
-      line-height: 1.4;
-    }
-
-    .slide-badge {
-      padding: 8px 14px;
-      border: 1px solid var(--border-strong);
-      border-radius: 5px;
-      background-color: var(--surface);
-      font-family: var(--font-mono);
-      font-size: 13px;
-      font-weight: 500;
-      color: var(--ink);
-      white-space: nowrap;
-      font-variant-ligatures: none;
-    }
-
-    .compare-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 28px;
-      flex: 1 1 auto;
-      min-height: 0;
-    }
-
-    .pane {
-      display: flex;
-      flex-direction: column;
-      background-color: var(--surface);
-      border-radius: 6px;
+      background-color: var(--canvas-emerald);
       overflow: hidden;
-      min-height: 0;
     }
 
-    .pane-before {
-      border: 1px solid var(--warn-border);
-    }
-
-    .pane-after {
-      border: 1px solid var(--border-strong);
-    }
-
-    .pane-bar {
+    /* Top Minimal Header Bar */
+    .cover-top {
+      height: 96px;
+      padding: 32px 48px 0 48px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 13px 20px;
-      font-family: var(--font-mono);
-      font-size: 13px;
-      font-weight: 500;
       flex-shrink: 0;
+    }
+
+    .cover-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-mono);
+      font-size: 16px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: #E7F3EE;
       font-variant-ligatures: none;
     }
 
-    .pane-before .pane-bar {
-      background-color: var(--warn-bg);
-      border-bottom: 1px solid var(--warn-border);
-      color: var(--warn-ink);
+    .label-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: var(--warm);
+      flex-shrink: 0;
     }
 
-    .pane-after .pane-bar {
-      background-color: var(--surface-tint);
-      border-bottom: 1px solid var(--border);
-      color: var(--ink);
-    }
-
-    .status-pill {
-      padding: 3px 9px;
-      border-radius: 4px;
-      font-size: 12px;
+    .cover-badge {
+      padding: 10px 18px;
+      border-radius: 6px;
+      background-color: var(--canvas-emerald-panel);
+      border: 1px solid var(--canvas-emerald-border);
+      color: var(--ground);
+      font-family: var(--font-mono);
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
       white-space: nowrap;
       font-variant-ligatures: none;
     }
 
-    .pill-warn {
-      background-color: var(--surface);
-      border: 1px solid var(--warn-border);
-      color: var(--warn-ink);
-    }
-
-    .pill-ok {
-      background-color: var(--accent);
-      border: 1px solid var(--accent);
-      color: var(--surface);
-    }
-
-    /* Left Pane: Broken Legacy Elementor Visual */
-    .before-body {
-      padding: 20px 22px;
-      display: flex;
-      flex-direction: column;
-      flex: 1 1 auto;
-      min-height: 0;
-      background-color: var(--ground);
-    }
-
-    .viewport-cut {
+    /* Main Showcase Stage (~88% of canvas) */
+    .showcase-stage {
       position: relative;
-      background-color: var(--surface);
-      border: 1px solid var(--border-strong);
-      border-radius: 5px;
-      padding: 18px 20px;
-      overflow: hidden;
+      width: 1600px;
+      height: 1104px;
       flex: 1 1 auto;
+    }
+
+    /* Left/Main Desktop Browser Window */
+    .desktop-window {
+      position: absolute;
+      left: 48px;
+      top: 20px;
+      width: 1152px;
+      height: 1040px;
+      background-color: var(--ground);
+      color: var(--ink);
+      border-radius: 14px;
+      border: 1px solid #3A7A65;
+      box-shadow: 0 32px 72px rgba(3, 18, 13, 0.52);
+      overflow: hidden;
       display: flex;
       flex-direction: column;
+    }
+
+    .browser-chrome {
+      height: 44px;
+      padding: 0 20px;
+      background-color: var(--surface-tint);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      flex-shrink: 0;
     }
 
-    .spill-rule {
-      position: absolute;
-      top: 0;
-      bottom: 0;
-      right: 84px;
-      border-right: 2px dashed var(--warn-ink);
-      z-index: 4;
+    .chrome-dots {
+      display: flex;
+      align-items: center;
+      gap: 8px;
     }
 
-    .spill-label {
-      position: absolute;
-      top: 76px;
-      right: 96px;
-      padding: 4px 9px;
+    .chrome-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+    }
+
+    .dot-1 { background-color: var(--warm); }
+    .dot-2 { background-color: #C7B28E; }
+    .dot-3 { background-color: #4D8672; }
+
+    .chrome-url {
+      padding: 5px 28px;
+      border-radius: 5px;
       background-color: var(--surface);
-      border: 1px solid var(--warn-border);
-      border-radius: 4px;
-      color: var(--warn-ink);
+      border: 1px solid var(--border);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-secondary);
+      font-variant-ligatures: none;
+    }
+
+    .chrome-meta {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent-mid);
+      letter-spacing: 0.03em;
+      padding-right: 68px;
+      font-variant-ligatures: none;
+    }
+
+    /* Clinic Desktop Navbar */
+    .site-nav-bar {
+      padding: 18px 96px 18px 36px;
+      border-bottom: 1px solid var(--border);
+      background-color: var(--ground);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-shrink: 0;
+    }
+
+    .site-wordmark {
+      font-family: var(--font-display);
+      font-size: 23px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .site-nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 14.5px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+    }
+
+    .site-cta {
+      padding: 10px 18px;
+      border-radius: 5px;
+      background-color: var(--accent);
+      color: var(--surface);
+      font-size: 14px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* Clinic Desktop Hero */
+    .site-hero {
+      padding: 34px 96px 28px 36px;
+      display: grid;
+      grid-template-columns: 0.94fr 1.06fr;
+      gap: 34px;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 11px;
+      margin-bottom: 14px;
+      border-radius: 999px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
       font-family: var(--font-mono);
       font-size: 11px;
       font-weight: 500;
-      white-space: nowrap;
-      z-index: 5;
+      letter-spacing: 0.05em;
+      color: var(--ink-secondary);
       font-variant-ligatures: none;
     }
 
-    .broken-nav {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border);
-      margin-right: -54px;
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--warm);
     }
 
-    .broken-brand {
+    .site-hero h1 {
+      margin: 0 0 16px;
       font-family: var(--font-display);
-      font-size: 19px;
+      font-size: 40px;
+      font-weight: 500;
+      line-height: 1.09;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+
+    .site-hero-lead {
+      margin: 0 0 22px;
+      font-size: 15.5px;
+      line-height: 1.55;
+      color: var(--ink-secondary);
+      max-width: 42ch;
+    }
+
+    .site-hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .site-btn-primary {
+      padding: 12px 22px;
+      border-radius: 5px;
+      background-color: var(--accent);
+      color: var(--surface);
+      font-size: 14.5px;
       font-weight: 600;
       white-space: nowrap;
     }
 
-    .broken-cta {
-      padding: 8px 14px;
-      background-color: var(--ink);
-      color: var(--surface);
-      border-radius: 4px;
-      font-size: 13px;
+    .site-btn-outline {
+      padding: 12px 20px;
+      border-radius: 5px;
+      background-color: var(--surface);
+      border: 1px solid var(--border-strong);
+      color: var(--ink);
+      font-size: 14.5px;
+      font-weight: 500;
       white-space: nowrap;
     }
 
-    .dead-padding {
-      padding: 18px 14px;
-      background-color: var(--warn-bg);
-      border: 1px dashed var(--warn-border);
-      color: var(--warn-ink);
+    .hero-photo-frame {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px;
+      box-shadow: 0 14px 32px rgba(15, 61, 46, 0.08);
+    }
+
+    .hero-photo-img {
+      width: 100%;
+      height: 306px;
+      object-fit: cover;
+      object-position: center 20%;
+      border-radius: 6px;
+    }
+
+    .hero-photo-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 9px 4px 1px;
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+    }
+
+    .hero-photo-tag {
       font-family: var(--font-mono);
-      font-size: 12px;
-      text-align: left;
+      font-size: 11px;
+      color: var(--warm);
+      font-weight: 500;
       font-variant-ligatures: none;
     }
 
-    .spill-block {
-      padding: 16px 18px;
-      background-color: var(--ground);
-      border: 1px solid var(--warn-border);
-      margin-left: -12px;
-      margin-right: -70px;
+    /* Desktop Facts Strip */
+    .site-facts {
+      padding: 14px 96px 14px 36px;
+      background-color: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+      flex-shrink: 0;
     }
 
-    .spill-block h2 {
-      margin: 0 0 8px;
-      font-family: var(--font-display);
-      font-size: 22px;
-      line-height: 1.18;
+    .fact-item-label {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-secondary);
+      margin-bottom: 3px;
+      font-variant-ligatures: none;
+    }
+
+    .fact-item-val {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 600;
       color: var(--ink);
     }
 
-    .spill-block p {
-      margin: 0 0 12px;
-      font-size: 13.5px;
-      line-height: 1.45;
-      color: var(--ink-secondary);
-      max-width: 50ch;
-    }
-
-    .addon-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      padding-top: 12px;
-      border-top: 1px solid var(--border);
-    }
-
-    .addon-tag {
-      padding: 4px 9px;
-      background-color: var(--warn-bg);
-      border: 1px solid var(--warn-border);
-      border-radius: 4px;
-      color: var(--warn-ink);
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      white-space: nowrap;
-      font-variant-ligatures: none;
-    }
-
-    .pane-foot {
-      padding: 11px 20px;
-      border-top: 1px solid var(--border);
-      background-color: var(--surface);
-      font-family: var(--font-mono);
-      font-size: 12px;
-      color: var(--ink-secondary);
-      display: flex;
-      justify-content: space-between;
-      flex-shrink: 0;
-      font-variant-ligatures: none;
-    }
-
-    /* Right Pane: After Clean Flexbox Rescue */
-    .after-body {
-      padding: 20px 24px;
+    /* Desktop Studio Gallery Strip */
+    .site-gallery-band {
+      padding: 24px 96px 26px 36px;
+      flex: 1 1 auto;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 16px;
-      flex: 1 1 auto;
       min-height: 0;
-      background-color: var(--ground);
     }
 
-    .mini-header {
+    .gallery-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .gallery-head h2 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .gallery-kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      color: var(--warm);
+      font-variant-ligatures: none;
+    }
+
+    .gallery-pair {
+      display: grid;
+      grid-template-columns: 1.08fr 1fr;
+      gap: 20px;
+      flex: 1 1 auto;
+      min-height: 0;
+    }
+
+    .gallery-tile {
+      display: flex;
+      flex-direction: column;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      min-height: 0;
+    }
+
+    .gallery-tile img {
+      width: 100%;
+      height: 252px;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .gallery-tile-foot {
+      padding: 12px 16px;
+      border-top: 1px solid var(--border);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border);
-      flex-shrink: 0;
+      gap: 10px;
     }
 
-    .mini-wordmark {
+    .gallery-tile-title {
       font-family: var(--font-display);
-      font-size: 19px;
-      font-weight: 600;
+      font-size: 16px;
+      font-weight: 500;
       color: var(--ink);
     }
 
-    .mini-nav {
+    .gallery-tile-meta {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+      font-variant-ligatures: none;
+    }
+
+    /* Right Overlapping Foreground: 390px Mobile Preview Frame */
+    .phone-frame {
+      position: absolute;
+      right: 48px;
+      top: 44px;
+      width: 416px;
+      padding: 12px;
+      background-color: var(--bezel-dark);
+      border: 2px solid var(--bezel-stroke);
+      border-radius: 34px;
+      box-shadow: 0 36px 84px rgba(2, 14, 10, 0.65);
+    }
+
+    .phone-screen {
+      width: 390px;
+      height: 896px;
+      background-color: var(--ground);
+      color: var(--ink);
+      border-radius: 23px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .phone-status {
+      height: 38px;
+      padding: 0 18px;
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
       display: flex;
       align-items: center;
-      gap: 16px;
-      font-size: 13px;
-      color: var(--ink-secondary);
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink);
+      flex-shrink: 0;
+      font-variant-ligatures: none;
     }
 
-    .mini-btn {
-      padding: 7px 14px;
-      background-color: var(--accent);
-      color: var(--surface);
-      border-radius: 4px;
-      font-size: 13px;
-      font-weight: 600;
-      white-space: nowrap;
+    .phone-width-pill {
+      padding: 3px 9px;
+      border-radius: 999px;
+      background-color: var(--surface-tint);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-size: 10.5px;
+      font-weight: 500;
     }
 
-    .after-hero-split {
-      display: grid;
-      grid-template-columns: 0.92fr 1.08fr;
-      gap: 20px;
+    .phone-header {
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--border);
+      background-color: var(--ground);
+      display: flex;
       align-items: center;
+      justify-content: space-between;
       flex-shrink: 0;
     }
 
-    .after-hero-copy h2 {
-      margin: 0 0 10px;
+    .phone-wordmark {
       font-family: var(--font-display);
-      font-size: 25px;
-      font-weight: 500;
-      line-height: 1.14;
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
       color: var(--ink);
     }
 
-    .after-hero-copy p {
-      margin: 0 0 14px;
+    .phone-book-btn {
+      padding: 7px 13px;
+      border-radius: 5px;
+      background-color: var(--accent);
+      color: var(--surface);
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    .phone-hero {
+      padding: 20px 20px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      flex-shrink: 0;
+    }
+
+    .phone-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      color: var(--ink-secondary);
+      font-variant-ligatures: none;
+    }
+
+    .phone-hero h2 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 27px;
+      font-weight: 500;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .phone-lead {
+      margin: 0;
       font-size: 13.5px;
       line-height: 1.5;
       color: var(--ink-secondary);
     }
 
-    .after-hero-actions {
-      display: flex;
-      gap: 8px;
-      align-items: center;
+    .phone-primary-cta {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 5px;
+      background-color: var(--accent);
+      color: var(--surface);
+      font-size: 14px;
+      font-weight: 600;
+      text-align: center;
     }
 
-    .mini-btn-outline {
-      padding: 7px 12px;
-      border: 1px solid var(--border-strong);
+    .phone-hero-photo {
+      width: 100%;
+      height: 196px;
+      object-fit: cover;
+      object-position: center 20%;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    /* Mobile Fee & Atmosphere Panel */
+    .phone-lower {
+      padding: 16px 20px 18px;
       background-color: var(--surface);
-      color: var(--ink);
-      border-radius: 4px;
+      border-top: 1px solid var(--border);
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .phone-fee-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      letter-spacing: 0.04em;
+      font-variant-ligatures: none;
+    }
+
+    .phone-fee-list {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--border);
+    }
+
+    .phone-fee-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 9px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+    }
+
+    .phone-fee-code {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--accent-mid);
+      margin-right: 8px;
+      font-variant-ligatures: none;
+    }
+
+    .phone-fee-amt {
+      font-family: var(--font-mono);
       font-size: 13px;
       font-weight: 500;
-      white-space: nowrap;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+      font-variant-ligatures: none;
     }
 
-    .after-photo {
-      width: 100%;
-      height: 210px;
+    .phone-detail-strip {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px;
+      border-radius: 7px;
+      background-color: var(--ground);
+      border: 1px solid var(--border);
+    }
+
+    .phone-detail-thumb {
+      width: 66px;
+      height: 50px;
       object-fit: cover;
       border-radius: 5px;
-      border: 1px solid var(--border);
-      display: block;
-    }
-
-    .mini-fee-table {
-      width: 100%;
-      border-collapse: collapse;
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 5px;
-      overflow: hidden;
-      font-size: 13px;
       flex-shrink: 0;
     }
 
-    .mini-fee-table th,
-    .mini-fee-table td {
-      padding: 10px 14px;
-      border-bottom: 1px solid var(--border);
-      text-align: left;
-    }
-
-    .mini-fee-table tr:last-child td {
-      border-bottom: 0;
-    }
-
-    .mini-fee-table th {
-      background-color: var(--surface-tint);
-      font-family: var(--font-mono);
-      font-size: 11px;
-      color: var(--ink-secondary);
-      font-variant-ligatures: none;
-    }
-
-    .mini-fee-table .amt {
-      text-align: right;
-      font-family: var(--font-mono);
+    .phone-detail-title {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 14px;
       font-weight: 500;
       color: var(--ink);
-      font-variant-numeric: tabular-nums;
+      margin-bottom: 2px;
     }
 
-    .mini-fee-table .code {
-      font-family: var(--font-mono);
-      color: var(--accent);
-      white-space: nowrap;
-    }
-
-    /* Telemetry Strip */
-    .telemetry-strip {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      background-color: var(--surface);
-      border: 1px solid var(--border-strong);
-      border-radius: 6px;
-      overflow: hidden;
-      flex-shrink: 0;
-    }
-
-    .tel-cell {
-      padding: 16px 22px;
-      border-right: 1px solid var(--border);
-    }
-
-    .tel-cell:last-child {
-      border-right: 0;
-    }
-
-    .tel-label {
+    .phone-detail-sub {
       display: block;
-      font-family: var(--font-mono);
-      font-size: 12px;
+      font-size: 11.5px;
       color: var(--ink-secondary);
-      margin-bottom: 5px;
-      font-variant-ligatures: none;
-    }
-
-    .tel-value {
-      display: block;
-      font-family: var(--font-mono);
-      font-size: 23px;
-      font-weight: 500;
-      color: var(--ink);
-      margin-bottom: 4px;
-      font-variant-numeric: tabular-nums;
-      font-variant-ligatures: none;
-    }
-
-    .tel-note {
-      display: block;
-      font-size: 13px;
-      font-weight: 500;
-      color: var(--accent);
       line-height: 1.3;
     }
 
-    .slide-footer {
+    /* High-Contrast Emerald Metric Pill */
+    .metric-pill {
+      position: absolute;
+      right: 48px;
+      top: 992px;
+      width: 416px;
+      height: 68px;
+      padding: 0 20px;
+      border-radius: 12px;
+      background-color: var(--pill-emerald);
+      border: 1.5px solid var(--pill-border);
+      box-shadow: 0 20px 44px rgba(2, 14, 10, 0.48);
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      font-family: var(--font-mono);
-      font-size: 12px;
-      color: var(--ink-secondary);
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .metric-pill-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: var(--pill-mint);
       flex-shrink: 0;
+    }
+
+    .metric-pill-text {
+      font-family: var(--font-mono);
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--ground);
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
       font-variant-ligatures: none;
     }
   </style>
 </head>
 <body>
-  <div class="slide">
-    <header class="slide-header">
-      <div>
-        <h1>Northstar Dental Studio: Elementor Pro Rescue</h1>
-        <p class="slide-subtitle">Legacy section nesting and 390px horizontal mobile spill rebuilt into lean Flexbox containers and PHP 8.1+ asset hygiene.</p>
+  <div class="cover">
+    <header class="cover-top">
+      <div class="cover-label">
+        <span class="label-dot" aria-hidden="true"></span>
+        <span>NORTHSTAR DENTAL STUDIO · ELEMENTOR PRO RESCUE</span>
       </div>
-      <span class="slide-badge">REFERENCE SPECIMEN / 01</span>
+      <div class="cover-badge">FLEXBOX REFACTOR · 0px MOBILE OVERFLOW</div>
     </header>
 
-    <div class="compare-grid">
-      <!-- BEFORE -->
-      <section class="pane pane-before">
-        <div class="pane-bar">
-          <span>BEFORE: LEGACY ELEMENTOR SECTIONS</span>
-          <span class="status-pill pill-warn">68px MOBILE OVERFLOW</span>
+    <main class="showcase-stage">
+      <!-- Left/Main Finished Desktop Browser Window -->
+      <section class="desktop-window" aria-label="Finished Northstar Dental Studio desktop preview">
+        <div class="browser-chrome">
+          <div class="chrome-dots" aria-hidden="true">
+            <span class="chrome-dot dot-1"></span>
+            <span class="chrome-dot dot-2"></span>
+            <span class="chrome-dot dot-3"></span>
+          </div>
+          <div class="chrome-url">northstardental.studio</div>
+          <div class="chrome-meta">ELEMENTOR PRO · FLEXBOX</div>
         </div>
-        <div class="before-body">
-          <div class="viewport-cut">
-            <div class="spill-rule"></div>
-            <span class="spill-label">390px edge -&gt; 68px spill</span>
 
-            <div class="broken-nav">
-              <span class="broken-brand">Northstar Dental (H1 #1)</span>
-              <span class="broken-cta">Book New Patient Appointment Today</span>
+        <div class="site-nav-bar">
+          <div class="site-wordmark">Northstar Dental Studio</div>
+          <div class="site-nav-links">
+            <span>Studio</span>
+            <span>Treatments</span>
+            <span>Fee Guide</span>
+            <span>FAQ</span>
+            <span class="site-cta">Book a Visit</span>
+          </div>
+        </div>
+
+        <div class="site-hero">
+          <div>
+            <div class="hero-eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>BOUTIQUE PREVENTIVE DENTISTRY</span>
             </div>
-
-            <div class="dead-padding">
-              STACKED MOBILE PADDING: 140px section + 90px column
+            <h1>Preventive dentistry built around calm visits and clear fees.</h1>
+            <p class="site-hero-lead">Unrushed 75-minute hygiene visits, gentle digital diagnostics, and transparent ADA fee schedules inside a quiet neighborhood studio.</p>
+            <div class="site-hero-actions">
+              <span class="site-btn-primary">Schedule an Exam</span>
+              <span class="site-btn-outline">Review Fee Guide</span>
             </div>
-
-            <div class="spill-block">
-              <h2>Preventive dentistry built around calm visits (H1 #2 via eael-dual-color-header)</h2>
-              <p>Hardcoded margin_mobile: -42px and widget _element_custom_width: 458px push copy past the 390px viewport edge while clipping mobile actions.</p>
-              <span class="broken-cta">Schedule an Exam (_element_custom_width: 458px)</span>
-            </div>
-
-            <div class="dead-padding">
-              BROKEN HERO LCP: unsized custom image crop + 5 Google Font families
-            </div>
-
-            <div class="addon-row">
-              <span class="addon-tag">eael-dual-color-header (+84 KB)</span>
-              <span class="addon-tag">uael-infotable (+78 KB)</span>
-              <span class="addon-tag">jet-elements-slider (+96 KB)</span>
-              <span class="addon-tag">happy-accordion (+54 KB)</span>
+          </div>
+          <div class="hero-photo-frame">
+            <img
+              class="hero-photo-img"
+              src="./assets/northstar-consultation.jpg"
+              alt="Northstar dentist reviewing a digital care plan on a tablet with a relaxed smiling patient"
+              width="1376"
+              height="768"
+            >
+            <div class="hero-photo-bar">
+              <span>One-on-one digital plan review before every visit</span>
+              <span class="hero-photo-tag">DAYLIGHT STUDIO</span>
             </div>
           </div>
         </div>
-        <div class="pane-foot">
-          <span>37 legacy section/column wrappers (11 inner sections)</span>
-          <span>4 addon packs (+312 KB unused CSS)</span>
+
+        <div class="site-facts">
+          <div>
+            <span class="fact-item-label">Studio Hours</span>
+            <span class="fact-item-val">Mon to Fri, 8:00 to 18:00</span>
+          </div>
+          <div>
+            <span class="fact-item-label">Insurance</span>
+            <span class="fact-item-val">Direct electronic PPO filing</span>
+          </div>
+          <div>
+            <span class="fact-item-label">Appointments</span>
+            <span class="fact-item-val">Same-week hygiene openings</span>
+          </div>
+          <div>
+            <span class="fact-item-label">Diagnostics</span>
+            <span class="fact-item-val">Low-dose 3D digital imaging</span>
+          </div>
+        </div>
+
+        <div class="site-gallery-band">
+          <div class="gallery-head">
+            <h2>A quiet architectural space designed to ease every visit</h2>
+            <span class="gallery-kicker">STUDIO &amp; CLINICAL SPACES</span>
+          </div>
+          <div class="gallery-pair">
+            <article class="gallery-tile">
+              <img
+                src="./assets/northstar-treatment-suite.jpg"
+                alt="Sunlit white-oak dental treatment suite with floor-to-ceiling courtyard view"
+                width="1200"
+                height="896"
+              >
+              <div class="gallery-tile-foot">
+                <span class="gallery-tile-title">Sunlit Clinical Suite</span>
+                <span class="gallery-tile-meta">COURTYARD VIEW · 3D IMAGING</span>
+              </div>
+            </article>
+            <article class="gallery-tile">
+              <img
+                src="./assets/northstar-dental-studio.jpg"
+                alt="Calm travertine and sage dental studio reception lounge"
+                width="1376"
+                height="768"
+              >
+              <div class="gallery-tile-foot">
+                <span class="gallery-tile-title">Calm Reception Lounge</span>
+                <span class="gallery-tile-meta">TRAVERTINE · ZERO RUSH</span>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
 
-      <!-- AFTER -->
-      <section class="pane pane-after">
-        <div class="pane-bar">
-          <span>AFTER: ELEMENTOR FLEXBOX CONTAINERS</span>
-          <span class="status-pill pill-ok">0px OVERFLOW / CLEAN CWV</span>
-        </div>
-        <div class="after-body">
-          <div class="mini-header">
-            <span class="mini-wordmark">Northstar Dental Studio</span>
-            <div class="mini-nav">
-              <span>Treatments</span>
-              <span>Fee Guide</span>
-              <span>FAQ</span>
-              <span class="mini-btn">Book a Visit</span>
-            </div>
+      <!-- Right Overlapping Foreground: 390px Mobile Preview Frame -->
+      <aside class="phone-frame" aria-label="Reflowed 390px mobile preview">
+        <div class="phone-screen">
+          <div class="phone-status">
+            <span>9:41</span>
+            <span class="phone-width-pill">390px · 0px SPILL</span>
+            <span>5G</span>
           </div>
 
-          <div class="after-hero-split">
-            <div class="after-hero-copy">
-              <h2>Preventive dentistry built around calm visits and clear fees.</h2>
-              <p>Unrushed 75-minute hygiene visits, low-dose digital diagnostics, and upfront ADA fee schedules inside a serene neighborhood studio.</p>
-              <div class="after-hero-actions">
-                <span class="mini-btn">Schedule an Exam</span>
-                <span class="mini-btn-outline">Fee Guide</span>
+          <div class="phone-header">
+            <span class="phone-wordmark">Northstar Dental</span>
+            <span class="phone-book-btn">Book a Visit</span>
+          </div>
+
+          <div class="phone-hero">
+            <div class="phone-kicker">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>BOUTIQUE PREVENTIVE DENTISTRY</span>
+            </div>
+            <h2>Preventive dentistry built around calm visits and clear fees.</h2>
+            <p class="phone-lead">Unrushed 75-minute hygiene visits, gentle diagnostics, and upfront ADA fee schedules.</p>
+            <div class="phone-primary-cta">Schedule an Exam</div>
+            <img
+              class="phone-hero-photo"
+              src="./assets/northstar-consultation.jpg"
+              alt="Dentist and smiling patient reviewing digital tablet together"
+              width="1376"
+              height="768"
+            >
+          </div>
+
+          <div class="phone-lower">
+            <div class="phone-fee-head">
+              <span>TRANSPARENT ADA FEE GUIDE</span>
+              <span>DIRECT PPO</span>
+            </div>
+            <div class="phone-fee-list">
+              <div class="phone-fee-row">
+                <span><span class="phone-fee-code">D0150</span>New Patient Exam</span>
+                <span class="phone-fee-amt">$145</span>
+              </div>
+              <div class="phone-fee-row">
+                <span><span class="phone-fee-code">D1110</span>Preventive Polish</span>
+                <span class="phone-fee-amt">$165</span>
+              </div>
+              <div class="phone-fee-row">
+                <span><span class="phone-fee-code">D0210</span>Digital X-Ray Series</span>
+                <span class="phone-fee-amt">$180</span>
               </div>
             </div>
-            <div>
-              <img class="after-photo" src="./assets/northstar-dental-studio.jpg" alt="Northstar Dental Studio reception room" width="1376" height="768">
+            <div class="phone-detail-strip">
+              <img
+                class="phone-detail-thumb"
+                src="./assets/northstar-details.jpg"
+                alt="Fresh eucalyptus in ceramic vase on sunlit travertine counter"
+                width="1200"
+                height="896"
+              >
+              <div>
+                <span class="phone-detail-title">Sensory-Calm Environment</span>
+                <span class="phone-detail-sub">Fresh eucalyptus, warm linen, and quiet courtyard suites.</span>
+              </div>
             </div>
           </div>
-
-          <table class="mini-fee-table">
-            <thead>
-              <tr>
-                <th>ADA Code</th>
-                <th>Standard Clinical Procedure</th>
-                <th>Duration</th>
-                <th style="text-align: right;">Fee</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="code">D0150</td>
-                <td>Comprehensive New Patient Oral Evaluation</td>
-                <td>45 min</td>
-                <td class="amt">$145</td>
-              </tr>
-              <tr>
-                <td class="code">D1110</td>
-                <td>Adult Preventive Prophylaxis &amp; Polish</td>
-                <td>45 min</td>
-                <td class="amt">$165</td>
-              </tr>
-              <tr>
-                <td class="code">D2391</td>
-                <td>Single-Surface Composite Resin Restoration</td>
-                <td>40 min</td>
-                <td class="amt">$240</td>
-              </tr>
-            </tbody>
-          </table>
         </div>
-        <div class="pane-foot">
-          <span>Pure Flexbox containers (isInner: true children)</span>
-          <span>image_size: full + eager/high LCP filter</span>
-        </div>
-      </section>
-    </div>
+      </aside>
 
-    <section class="telemetry-strip" aria-label="Local staging lab benchmark">
-      <div class="tel-cell">
-        <span class="tel-label">DOM Nodes (Lab Model)</span>
-        <span class="tel-value">2,480 -&gt; 410</span>
-        <span class="tel-note">-83.5% modeled rendered nodes</span>
+      <!-- Crisp High-Contrast Emerald Metric Pill -->
+      <div class="metric-pill" aria-label="Elementor rescue benchmark metrics">
+        <span class="metric-pill-dot" aria-hidden="true"></span>
+        <span class="metric-pill-text">2,480 -&gt; 410 DOM · 0px MOBILE SPILL</span>
       </div>
-      <div class="tel-cell">
-        <span class="tel-label">Unused Addon CSS</span>
-        <span class="tel-value">312 KB -&gt; 0 KB</span>
-        <span class="tel-note">Scoped dequeue at priority 100</span>
-      </div>
-      <div class="tel-cell">
-        <span class="tel-label">390px Mobile Overflow</span>
-        <span class="tel-value">68 px -&gt; 0 px</span>
-        <span class="tel-note">Verified scrollWidth === 390</span>
-      </div>
-      <div class="tel-cell">
-        <span class="tel-label">Legacy Section Wrappers</span>
-        <span class="tel-value">37 -&gt; 0 nodes</span>
-        <span class="tel-note">55 -&gt; 23 parsed Elementor nodes</span>
-      </div>
-    </section>
-
-    <footer class="slide-footer">
-      <span>Fictional reference engineering specimen &amp; simulated local staging lab benchmark (Northstar Dental Studio)</span>
-      <span>Elementor Pro Flexbox + PHP 8.1+ MU-Plugin</span>
-    </footer>
+    </main>
   </div>
 </body>
 </html>

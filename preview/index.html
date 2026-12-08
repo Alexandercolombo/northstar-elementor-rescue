@@ -10,15 +10,18 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
     :root {
-      --ground: #F4F6F3;
-      --surface: #FBFDFB;
-      --surface-tint: #EAEFE9;
-      --ink: #14362B;
-      --ink-secondary: #435B52;
-      --accent: #1E6B5C;
-      --accent-hover: #165246;
-      --border: #D5DDD6;
-      --border-strong: #B8C4BA;
+      --ground: #F4F9F7;
+      --surface: #FBFDFC;
+      --surface-tint: #E6F0EC;
+      --ink: #0F3D2E;
+      --ink-secondary: #3E5950;
+      --accent: #0F3D2E;
+      --accent-hover: #0B2D22;
+      --accent-mid: #1D6B53;
+      --warm: #C96A40;
+      --warm-tint: #F7EFEA;
+      --border: #D3E0DB;
+      --border-strong: #B0C5BD;
       --warn-ink: #8C3B2B;
       --warn-bg: #F7ECE9;
       --warn-border: #DFC3BC;
@@ -254,7 +257,7 @@
     }
 
     .hero-section {
-      padding-block: 68px 56px;
+      padding-block: 60px 56px;
     }
 
     .hero-flex {
@@ -264,26 +267,51 @@
     }
 
     .hero-copy {
-      flex: 1 1 44%;
+      flex: 1 1 45%;
       min-width: 0;
     }
 
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+      padding: 5px 11px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background-color: var(--surface);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--ink-secondary);
+      font-variant-ligatures: none;
+    }
+
+    .kicker-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--warm);
+      flex-shrink: 0;
+    }
+
     .hero-copy h1 {
-      margin: 0 0 20px;
+      margin: 0 0 18px;
       font-family: var(--font-display);
       font-size: clamp(32px, 4vw, 48px);
       font-weight: 500;
-      line-height: 1.12;
+      line-height: 1.1;
       letter-spacing: -0.025em;
       color: var(--ink);
     }
 
     .hero-lead {
-      margin: 0 0 28px;
+      margin: 0 0 26px;
       font-size: 17px;
       line-height: 1.65;
       color: var(--ink-secondary);
-      max-width: 48ch;
+      max-width: 46ch;
     }
 
     .hero-actions {
@@ -293,17 +321,71 @@
       flex-wrap: wrap;
     }
 
+    .hero-trust-strip {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+    }
+
+    .hero-trust-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .trust-mark {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background-color: var(--accent-mid);
+      flex-shrink: 0;
+    }
+
     .hero-media {
-      flex: 1 1 56%;
+      flex: 1 1 55%;
       min-width: 0;
+    }
+
+    .hero-frame {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px;
+      box-shadow: 0 18px 40px rgba(15, 61, 46, 0.08);
     }
 
     .hero-photo {
       width: 100%;
       aspect-ratio: 1376 / 768;
       object-fit: cover;
+      object-position: center 20%;
       border-radius: 6px;
-      border: 1px solid var(--border);
+    }
+
+    .hero-frame-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 6px 2px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      flex-wrap: wrap;
+    }
+
+    .hero-frame-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--warm);
+      font-weight: 500;
+      font-variant-ligatures: none;
     }
 
     /* Studio Facts Band */
@@ -377,6 +459,95 @@
       max-width: 42ch;
     }
 
+    /* Studio & Clinical Spaces Asymmetric Magazine Gallery */
+    .spaces-grid {
+      display: grid;
+      grid-template-columns: 1.32fr 1fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .spaces-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      min-width: 0;
+    }
+
+    .space-card {
+      display: flex;
+      flex-direction: column;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      min-width: 0;
+    }
+
+    .space-card-feature {
+      height: 100%;
+    }
+
+    .space-photo {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .space-photo-tall {
+      flex: 1 1 auto;
+      min-height: 430px;
+      aspect-ratio: 1200 / 896;
+    }
+
+    .space-photo-wide {
+      aspect-ratio: 16 / 9;
+    }
+
+    .space-photo-detail {
+      aspect-ratio: 16 / 10;
+    }
+
+    .space-body {
+      padding: 20px 22px 22px;
+      border-top: 1px solid var(--border);
+      background-color: var(--surface);
+    }
+
+    .space-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .space-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--warm);
+      font-variant-ligatures: none;
+    }
+
+    .space-body h3 {
+      margin: 0 0 6px;
+      font-family: var(--font-display);
+      font-size: 21px;
+      font-weight: 500;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .space-body p {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: var(--ink-secondary);
+      max-width: 48ch;
+    }
+
     /* Treatments Flat Grid */
     .treatment-grid {
       display: grid;
@@ -414,8 +585,9 @@
     .treatment-num {
       font-family: var(--font-mono);
       font-size: 12px;
-      color: var(--accent);
+      color: var(--warm);
       white-space: nowrap;
+      font-variant-ligatures: none;
     }
 
     .treatment-row p {
@@ -462,8 +634,9 @@
     .fee-code {
       font-family: var(--font-mono);
       font-size: 13px;
-      color: var(--accent);
+      color: var(--accent-mid);
       white-space: nowrap;
+      font-variant-ligatures: none;
     }
 
     .fee-amount {
@@ -1028,6 +1201,15 @@
         gap: 32px;
       }
 
+      .spaces-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .space-photo-tall {
+        min-height: 0;
+        aspect-ratio: 4 / 3;
+      }
+
       .facts-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
@@ -1104,6 +1286,10 @@
       .hero-actions {
         flex-direction: column;
         align-items: stretch;
+      }
+
+      .space-body {
+        padding: 16px 18px 18px;
       }
 
       .facts-grid {
@@ -1217,6 +1403,7 @@
         <div class="container studio-header-inner">
           <a class="studio-wordmark" href="#panel-after">Northstar Dental Studio</a>
           <nav class="studio-nav" aria-label="Studio sections">
+            <a href="#studio">Studio</a>
             <a href="#treatments">Treatments</a>
             <a href="#fees">Fee Guide</a>
             <a href="#faq">FAQ</a>
@@ -1228,22 +1415,34 @@
       <div class="hero-section">
         <div class="container hero-flex">
           <div class="hero-copy">
+            <span class="hero-kicker"><span class="kicker-dot" aria-hidden="true"></span>BOUTIQUE PREVENTIVE DENTISTRY</span>
             <h1>Preventive dentistry built around calm visits and clear fees.</h1>
-            <p class="hero-lead">Unrushed 75-minute hygiene visits, low-dose digital diagnostics, and upfront ADA fee transparency inside a quiet neighborhood studio.</p>
+            <p class="hero-lead">Unrushed 75-minute hygiene visits, gentle digital diagnostics, and transparent ADA fee schedules inside a quiet neighborhood studio.</p>
             <div class="hero-actions">
               <button type="button" class="btn-primary" id="open-booking-hero">Schedule an Exam</button>
               <a class="btn-secondary" href="#fees">Review Fee Guide</a>
             </div>
+            <div class="hero-trust-strip" aria-label="Patient visit highlights">
+              <span class="hero-trust-item"><span class="trust-mark" aria-hidden="true"></span>75-min first visits</span>
+              <span class="hero-trust-item"><span class="trust-mark" aria-hidden="true"></span>Direct PPO filing</span>
+              <span class="hero-trust-item"><span class="trust-mark" aria-hidden="true"></span>Same-week openings</span>
+            </div>
           </div>
           <div class="hero-media">
-            <img
-              class="hero-photo"
-              src="./assets/northstar-dental-studio.jpg"
-              alt="Northstar Dental Studio reception room with travertine desk, white oak shelving, and sage armchairs"
-              width="1376"
-              height="768"
-              fetchpriority="high"
-            >
+            <div class="hero-frame">
+              <img
+                class="hero-photo"
+                src="./assets/northstar-consultation.jpg"
+                alt="Northstar dentist reviewing a digital preventive care plan on a tablet with a relaxed patient in a sunlit white-oak studio"
+                width="1376"
+                height="768"
+                fetchpriority="high"
+              >
+              <div class="hero-frame-bar">
+                <span>One-on-one digital plan review before every treatment</span>
+                <span class="hero-frame-tag">DAYLIGHT STUDIO</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -1269,11 +1468,75 @@
         </div>
       </div>
 
+      <div class="editorial-section" id="studio">
+        <div class="container">
+          <div class="section-head">
+            <h2>A quiet architectural space designed to ease every visit</h2>
+            <p class="section-note">Natural courtyard daylight, warm white oak, and calm acoustic rooms replace the rush and glare of conventional dental offices.</p>
+          </div>
+          <div class="spaces-grid">
+            <article class="space-card space-card-feature">
+              <img
+                class="space-photo space-photo-tall"
+                src="./assets/northstar-treatment-suite.jpg"
+                alt="Sunlit minimalist white-oak dental treatment suite with floor-to-ceiling planted courtyard view and chairside digital imaging"
+                width="1200"
+                height="896"
+                loading="lazy"
+              >
+              <div class="space-body">
+                <div class="space-meta">
+                  <span class="space-tag">01 / SUNLIT CLINICAL SUITE</span>
+                </div>
+                <h3>Courtyard-View Treatment Rooms</h3>
+                <p>Floor-to-ceiling greenery, custom white-oak millwork, and chairside low-dose 3D imaging keep preventive exams unhurried and clear from start to finish.</p>
+              </div>
+            </article>
+            <div class="spaces-stack">
+              <article class="space-card">
+                <img
+                  class="space-photo space-photo-wide"
+                  src="./assets/northstar-dental-studio.jpg"
+                  alt="Calm reception lounge with travertine check-in desk, indoor olive tree, white-oak shelving, and sage armchairs"
+                  width="1376"
+                  height="768"
+                  loading="lazy"
+                >
+                <div class="space-body">
+                  <div class="space-meta">
+                    <span class="space-tag">02 / CALM RECEPTION LOUNGE</span>
+                  </div>
+                  <h3>Unrushed Arrival Space</h3>
+                  <p>Staggered bookings, warm travertine, and quiet sage seating ensure you step straight into calm without a crowded waiting room.</p>
+                </div>
+              </article>
+              <article class="space-card">
+                <img
+                  class="space-photo space-photo-detail"
+                  src="./assets/northstar-details.jpg"
+                  alt="Fresh eucalyptus sprigs in a ceramic vessel resting on a travertine counter in warm morning sunlight"
+                  width="1200"
+                  height="896"
+                  loading="lazy"
+                >
+                <div class="space-body">
+                  <div class="space-meta">
+                    <span class="space-tag">03 / SENSORY-CALM ENVIRONMENT</span>
+                  </div>
+                  <h3>Tactile Botanical Details</h3>
+                  <p>Fresh eucalyptus, warm linen towels, and soft morning daylight are thoughtfully curated to lower stress from the moment you arrive.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <div class="editorial-section" id="treatments">
         <div class="container">
           <div class="section-head">
             <h2>Clinical treatments structured around long-term enamel health</h2>
-            <p class="section-note">Refactored into native Elementor Flexbox containers with balanced spacing tokens and zero third-party slider or accordion plugins.</p>
+            <p class="section-note">Unrushed preventive care, gentle digital diagnostics, and transparent ADA fee schedules designed to take the stress out of dental visits.</p>
           </div>
           <div class="treatment-grid">
             <article class="treatment-row">
@@ -1365,7 +1628,7 @@
         <div class="container">
           <div class="section-head">
             <h2>Common questions before your first visit</h2>
-            <p class="section-note">Semantic native disclosure controls replacing heavy third-party Elementor accordion JavaScript bundles.</p>
+            <p class="section-note">Clear answers on PPO insurance filing, appointment pacing, and how we keep every visit calm and transparent.</p>
           </div>
           <div class="faq-list">
             <details class="faq-item" open>
@@ -1384,10 +1647,10 @@
             </details>
             <details class="faq-item">
               <summary>
-                <span>How does the Elementor Flexbox rebuild stay safe when staff update copy?</span>
+                <span>How do you support patients who feel anxious at the dentist?</span>
                 <span class="faq-icon" aria-hidden="true"></span>
               </summary>
-                <p class="faq-answer">Every Flexbox container uses boxed widths, explicit responsive flex-direction and mobile padding controls, and zero negative horizontal margins, so routine copy edits stay safely inside the viewport.</p>
+              <p class="faq-answer">Every treatment suite overlooks a quiet planted courtyard, and your clinician walks through digital images on a tablet before starting. Warm-water biofilm cleaning, noise-dampened rooms, and staggered appointments keep the pace calm.</p>
             </details>
           </div>
         </div>
